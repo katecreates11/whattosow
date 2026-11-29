@@ -1905,6 +1905,132 @@ wrong call._
 - **Ready-to-queue brief:** target "how to test old seeds uk" / "are my seeds still good"; angle = check the tin before the catalogue, thrift not lecture; links → `seed-starting`, `seed-starting-kit`, → card 98 once live; voice = plain, "we've found" register, no stern tone about what to throw away.
 - **Added:** 2026-11-22 · **Run:** forager-2026-11-22
 
+---
+
+_Shortlist from the Forager's run of 29 November. Branched from
+`ideas/weekly-2026-11-22` (per card 85/wisdom.md's standing instruction)
+rather than stale `main`, which still shows only cards 1–29 — checked
+against all 99 cards above, `docs/CUT_LIST.md`, `docs/ANTI_PATTERNS.md` and
+`docs/dreams/wisdom.md` (consolidated 21 November, read from this same
+branch) before pitching. Note before the pitches: the board is now
+genuinely saturated for this window — bare-root (8 separate pitches),
+forcing (rhubarb/bulbs/chicory), storage, Christmas gifts, frost-countdown
+and the hosepipe-ban family are all already covered and still
+undecided — so this run went looking specifically for ground none of the
+99 cards touch, rather than adding a ninth angle on bare-root trees. Two
+came from the codebase itself, not a web search: the weather-brain work
+Kate shipped 16–17 November names its own next, unbuilt step, and nobody's
+pitched it yet._
+
+### 100. "Is this cold spell ordinary for your garden?" — read the frost record, not the forecast
+- **Type:** feature _(→ needs-spec on approval)_
+- **Status:** proposed
+- **Score:** High payoff / Low effort · reuses infrastructure Kate shipped two weeks ago, no new data source
+- **Evidence:** Met Office outlooks for the next fortnight point to an
+  unsettled, often cold and frosty early-to-mid December, with isolated
+  overnight lows approaching -10°C in places — so a reader's first proper
+  cold snap of the winter is landing right as this would ship.
+  `src/lib/frost-record.ts` (built 16–17 November, per
+  `docs/plans/weather-brain-2026-11.md`) already reads ten years of
+  archive nights for a gardener's own coordinates to work out their real
+  frost pattern — but nothing on the site currently says what that record
+  means for *this* cold spell. The weather-brain write-up names exactly
+  this move as its own next step ("compare this year's warmth so far with
+  the ten-year record… say so once, in the Answer") and flags it as
+  needing only "one more archive variable" — not yet built, not yet
+  pitched anywhere on this board. No UK weather or gardening site compares
+  a cold night to a reader's *own* ten-year pattern; they all compare to
+  the national average.
+- **Pitch:** when a cold night is coming (or has just passed), add one
+  honest, interpreted line to the Answer or `ColdSnapNote` — "about what
+  November usually does here" or "colder than nine of your last ten
+  Decembers" — worked out from the reader's own postcode record, not a
+  forecast headline. No stat tile, no graph: one sentence, in voice, with
+  a mono provenance footnote if it needs one, the same shape as
+  `ColdSnapNote` already uses.
+- **Ready-to-queue brief:** needs-spec — the only new work is the "one more
+  archive variable" the weather-brain notes already name; everything else
+  (the ten-year read, the postcode plumbing) exists today; design = one
+  sentence, never a tile or a chart; ships straight into the forecast cold
+  spell now arriving, so worth a fast spec rather than queuing behind the
+  bare-root backlog; Kate should review the exact wording against
+  COPY_REWRITES' ceiling on personifying the weather before it ships.
+- **Added:** 2026-11-29 · **Run:** forager-2026-11-29
+
+### 101. "What would your harvest cost at the shop?" — a grow-your-own value picker
+- **Type:** feature _(→ needs-spec on approval)_
+- **Status:** proposed
+- **Score:** High payoff / Medium effort · extends the calculator DNA onto genuinely new, currently-trending ground
+- **Evidence:** "Veg seed sales are up as more British families grow their
+  own produce to save money as inflation bites" (Fresh Produce Journal) —
+  a real, current UK trend, not a guess. Every UK consumer title already
+  runs its own version of this claim every January (Ideal Home, Homes &
+  Gardens, Garden's Illustrated, MyVoucherCodes) with borrowed, generic
+  numbers — courgettes costing roughly £179/year bought in versus pence to
+  grow, specialty tomatoes carrying a £7–14/kg markup, baby carrots at 25p
+  home-grown against £3.30/kg shop-bought — but every one of them is a
+  static article with someone else's numbers, never personalised to what a
+  reader actually grows. January is the UK's single biggest cost-of-living
+  and New Year's-resolution search moment, and a direct check confirms no
+  WTS page and no competitor tool turns "grow your own saves money" from a
+  claim into a number for a specific reader's own plot.
+- **Pitch:** pick what's on the plot or the wish-list — tomatoes,
+  courgettes, French beans, herbs, salad leaves — and roughly how many
+  plants, and it totals what that harvest would have cost at the shop
+  across a season. One plain sentence of judgement first ("that's roughly
+  a summer of shop-bought courgettes"), then the honest caveat the
+  advertiser versions leave out — your own time isn't free, and this is
+  the kind truth about it, not a hidden catch, matching the worth-
+  buying/skip honesty the site already does well on crop pages. Ends by
+  pointing at the seed and kit links already live on each crop's page —
+  the cheapest way there, not new commercial ground.
+- **Ready-to-queue brief:** needs-spec — a small per-crop "typical shop
+  cost per plant/row" lookup, 5–8 crops picked for the biggest supermarket
+  markup so the honest answer is a strong one (courgettes, tomatoes,
+  French beans, basil/herbs, salad leaves, chillies); UI = pick-and-tally
+  with one filling stack/tally visual, the same physical-metaphor family
+  as the Glut-o-meter and the green-manure bed-filler; one interpreted
+  sentence, mono footnote beneath, never a stat-tile row; affiliate = the
+  seed/kit links already on each linked crop page, nothing new; voice =
+  honest including the labour caveat, no "stop wasting money on veg"
+  framing, no price-shaming; best timed for the first weeks of January,
+  same mechanic as card 1's order-now window but for a reader who hasn't
+  started yet, not one re-ordering alliums.
+- **Added:** 2026-11-29 · **Run:** forager-2026-11-29
+
+### 102. Why has my kale gone purple? — the cold isn't killing it
+- **Type:** content
+- **Status:** proposed
+- **Score:** High payoff / Low effort
+- **Evidence:** a genuine, recurring winter query with no UK gardening
+  voice currently answering it well: brassica leaves (kale, sprouts,
+  purple-leaning cabbages) turning purple or red as the cold sets in is
+  anthocyanin, a pigment the plant produces as a cold response, confirmed
+  across several university-extension horticulture sources (Michigan
+  State, Clemson, Chicago Botanic Garden) — and it's genuinely linked to a
+  sweeter crop, not a dying one, since cold converts stored starches to
+  sugar. A direct check of WTS's own `growing-brassicas` guide confirms it
+  says nothing at all about leaf colour — the one question a worried
+  winter brassica grower actually types ("is this frost damage, or is my
+  plant dying?") has no answer on the site. December's forecast cold spell
+  (see card 100's evidence) is exactly the trigger that will have readers
+  noticing this on their own plants this week.
+- **Pitch:** the same reassurance recipe that's already worked twice on
+  this site ("Why your seeds won't come up," "Why your tomatoes are
+  splitting") — the plain explanation (a pigment switching on, not a
+  disease), the good news (often a sweeter harvest for it), and the one
+  case actually worth checking (a pale, patchy, stunted plant on poor soil
+  is a different, nutrient problem — not this). Ends facing forward: there
+  is nothing to do here except enjoy the colour.
+- **Ready-to-queue brief:** target "kale leaves turning purple" / "why are
+  my brussels sprouts purple"; angle = reassurance, not a problem to
+  solve; links → `growing-brassicas`, `protecting-vegetables-from-frost`;
+  voice = plain observation only, no personifying the cold or the plant
+  (COPY_REWRITES calibration rule — this is exactly the kind of line that
+  tempts a "the leaves blush against the frost" mistake); affiliate-light —
+  this is a pure trust-building FAQ piece, no forced buy-point.
+- **Added:** 2026-11-29 · **Run:** forager-2026-11-29
+
 ## Approved
 
 _(empty)_
