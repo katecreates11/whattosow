@@ -32,7 +32,9 @@ export interface EditorialSection {
   since?: string;
   note?: string;
   /** For "table": a scannable comparison, one buy link per row */
-  rows?: { name: string; use: string; price?: string; url: string }[];
+  rows?: { name: string; use: string; price?: string; url: string;
+    /** The one product the row links to (shown under the row, and used for click tracking) */
+    pick?: string }[];
   /** For "video": a short, silent allotment clip (3-8s web loop from scripts/video-web.sh).
    *  src = /videos/blog/<name>.mp4, poster = its first-frame webp. alt + caption as for images.
    *  Portrait clips render at a modest centred width; set wide for landscape clips. */
@@ -2578,8 +2580,11 @@ export const editorialPosts: EditorialPost[] = [
 
   // ─── Buying guides — higher-value kit (the commission multiplier) ───────────
   // Honest "what to look for + the options" guides for kit not personally owned;
-  // no star ratings (we only rate what we use). Amazon search links by product
-  // name so the link always finds the real, current product.
+  // no star ratings (we only rate what we use). Each row links to ONE real
+  // product page (Thompson & Morgan via Awin first, else an Amazon /dp/ page):
+  // search links sent readers to choose again without us (Nov 2026 findings).
+  // Picks and prices checked by hand on 1 Dec 2026: see
+  // docs/plans/buying-guide-picks-2026-12.md.
   {
     slug: "best-raised-beds-uk",
     title: "The best raised beds for a UK garden or allotment",
@@ -2627,11 +2632,11 @@ export const editorialPosts: EditorialPost[] = [
         type: "table",
         content: "",
         rows: [
-          { name: "Wooden raised bed kit", use: "The classic — warm, natural, easy to extend. Choose FSC/untreated for edibles", price: "~£40–120", url: "https://www.amazon.co.uk/s?k=wooden+raised+bed+kit+vegetables&tag=whattosow21-21" },
-          { name: "Metal / Corten steel bed", use: "Long-lasting and handsome; warms fast. Check food-safe steel", price: "~£60–180", url: "https://www.amazon.co.uk/s?k=metal+raised+garden+bed&tag=whattosow21-21" },
-          { name: "Tall raised planter (waist height)", use: "No bending at all — kindest on the back; needs more compost & water", price: "~£70–160", url: "https://www.amazon.co.uk/s?k=tall+raised+planter+vegetables&tag=whattosow21-21" },
-          { name: "Modular / extendable bed", use: "Start small, add sections as the plot grows", price: "~£35–90", url: "https://www.amazon.co.uk/s?k=modular+raised+bed&tag=whattosow21-21" },
-          { name: "Raised bed liner", use: "Lines timber to make it last and keeps soil off the wood", price: "~£10–20", url: "https://www.amazon.co.uk/s?k=raised+bed+liner&tag=whattosow21-21" },
+          { name: "Wooden raised bed kit", use: "The classic — warm, natural, easy to extend. Choose FSC/untreated for edibles", price: "~£35–60", pick: "Garden Gear wooden raised bed (60×60 to 110×90cm)", url: "https://www.thompson-morgan.com/p/garden-gear-wooden-raised-garden-bed/wkf5002TM" },
+          { name: "Metal / Corten steel bed", use: "Long-lasting and handsome; warms fast. Check food-safe steel", price: "~£40–50", pick: "Garden Gear metal raised bed", url: "https://www.thompson-morgan.com/p/garden-gear-metal-raised-garden-bed-green/g4789TM" },
+          { name: "Tall raised planter (waist height)", use: "No bending at all — kindest on the back; needs more compost & water", price: "~£110", pick: "LUXOAK wooden raised bed on legs, 40cm deep", url: "https://www.amazon.co.uk/dp/B0GZPC51W2?tag=whattosow21-21" },
+          { name: "Modular / extendable bed", use: "Start small, add sections as the plot grows", price: "~£80–160", pick: "GardenSkill extendable raised bed kit", url: "https://www.thompson-morgan.com/p/gardenskill-garden-raised-bed-03m-h-12-extendable-vegetable-planter-frame-kit-for-crops-flowers/grb300vTM" },
+          { name: "Raised bed liner", use: "Lines timber to make it last and keeps soil off the wood", price: "~£12–30", pick: "Heavy-duty raised bed liner", url: "https://www.thompson-morgan.com/p/raised-bed-liner-cover-heavy-duty-2in1-garden-planter-flower-box-vegetable-trough-lining-membrane-for-outdoor-greenhouse-allotment/grlbedlinermultiTM" },
         ],
       },
       {
@@ -2705,10 +2710,10 @@ export const editorialPosts: EditorialPost[] = [
         type: "table",
         content: "",
         rows: [
-          { name: "Wooden cold frame", use: "Hardening off & early sowings; tidy and long-lived", price: "~£40–110", url: "https://www.amazon.co.uk/s?k=wooden+cold+frame&tag=whattosow21-21" },
-          { name: "Walk-in 'grow house' (PE cover)", use: "Cheapest cover for trays & pots; replace the cover every few years", price: "~£25–70", url: "https://www.amazon.co.uk/s?k=walk+in+greenhouse+grow+house&tag=whattosow21-21" },
-          { name: "Mini lean-to greenhouse", use: "Tight spaces and balconies; sits against a wall", price: "~£40–100", url: "https://www.amazon.co.uk/s?k=mini+lean+to+greenhouse&tag=whattosow21-21" },
-          { name: "Polycarbonate greenhouse (4×6)", use: "Wind-tough, safe, insulating — best all-rounder for a plot", price: "~£200–450", url: "https://www.amazon.co.uk/s?k=polycarbonate+greenhouse+4x6&tag=whattosow21-21" },
+          { name: "Wooden cold frame", use: "Hardening off & early sowings; tidy and long-lived", price: "~£40", pick: "Garden Gear wooden cold frame", url: "https://www.thompson-morgan.com/p/garden-gear-wooden-cold-frame/g2164TM" },
+          { name: "Walk-in 'grow house' (PE cover)", use: "Cheapest cover for trays & pots; replace the cover every few years", price: "~£60", pick: "Garden Gear 6-shelf portable greenhouse (spare cover on the same page)", url: "https://www.thompson-morgan.com/p/garden-gear-premium-portable-6-shelf-greenhouse/g2179TM" },
+          { name: "Mini lean-to greenhouse", use: "Tight spaces and balconies; sits against a wall", price: "~£80", pick: "Garden Gear wooden 3-shelf greenhouse", url: "https://www.thompson-morgan.com/p/garden-gear-wooden-3-shelf-greenhouse/wkh0717TM" },
+          { name: "Polycarbonate greenhouse (4×6)", use: "Wind-tough, safe, insulating — best all-rounder for a plot", price: "~£200", pick: "Aoxun 6×4ft polycarbonate greenhouse, aluminium frame", url: "https://www.amazon.co.uk/dp/B0HCYP6ZDF?tag=whattosow21-21" },
           { name: "Aluminium & glass greenhouse", use: "The clearest light and the dream potting shed", price: "~£350–900", url: "https://www.amazon.co.uk/s?k=aluminium+glass+greenhouse&tag=whattosow21-21" },
         ],
       },
@@ -2782,11 +2787,11 @@ export const editorialPosts: EditorialPost[] = [
         type: "table",
         content: "",
         rows: [
-          { name: "Slimline water butt (100–150L)", use: "Tight spots and side returns; expect to top up in a dry spell", price: "~£30–55", url: "https://www.amazon.co.uk/s?k=slimline+water+butt&tag=whattosow21-21" },
-          { name: "Standard butt + stand (200–250L)", use: "The sensible default — get the stand for can-height flow", price: "~£40–80", url: "https://www.amazon.co.uk/s?k=water+butt+200+litre+with+stand&tag=whattosow21-21" },
-          { name: "Downpipe diverter kit", use: "Fills the butt far faster from a roof; overflow-safe", price: "~£10–20", url: "https://www.amazon.co.uk/s?k=water+butt+rain+diverter+kit&tag=whattosow21-21" },
-          { name: "Large allotment tank (500L+)", use: "Serious storage for a thirsty plot", price: "~£90–200", url: "https://www.amazon.co.uk/s?k=large+water+butt+500+litre&tag=whattosow21-21" },
-          { name: "Linking kit (connect two butts)", use: "Double your reserve when one fills", price: "~£8–15", url: "https://www.amazon.co.uk/s?k=water+butt+linking+kit&tag=whattosow21-21" },
+          { name: "Slimline water butt (100–150L)", use: "Tight spots and side returns; expect to top up in a dry spell", price: "~£35–40", pick: "100L slimline water butt kit with stand", url: "https://www.amazon.co.uk/dp/B0BLZ9GMHK?tag=whattosow21-21" },
+          { name: "Standard butt + stand (200–250L)", use: "The sensible default — get the stand for can-height flow", price: "~£60", pick: "Charles Bentley 210L water butt with stand and tap", url: "https://www.amazon.co.uk/dp/B00KXULWDG?tag=whattosow21-21" },
+          { name: "Downpipe diverter kit", use: "Fills the butt far faster from a roof; overflow-safe", price: "~£20–25", pick: "Floplast rainwater diverter (round and square pipes)", url: "https://www.amazon.co.uk/dp/B0B2QCHDZT?tag=whattosow21-21" },
+          { name: "Large allotment tank (500L+)", use: "Serious storage for a thirsty plot", price: "~£250", pick: "Rectangular water butt set, 350–650L", url: "https://www.amazon.co.uk/dp/B0BTPZCQQL?tag=whattosow21-21" },
+          { name: "Linking kit (connect two butts)", use: "Double your reserve when one fills", price: "~£8", pick: "Strata HydroSure connector kit", url: "https://www.amazon.co.uk/dp/B001DYWUNW?tag=whattosow21-21" },
         ],
       },
       {
@@ -2866,11 +2871,11 @@ export const editorialPosts: EditorialPost[] = [
         type: "table",
         content: "",
         rows: [
-          { name: "'Dalek' cold compost bin", use: "Cheap, simple, reliable — compost in about a year", price: "~£25–50", url: "https://www.amazon.co.uk/s?k=compost+bin+dalek&tag=whattosow21-21" },
-          { name: "Hot composter (insulated)", use: "Finished compost in weeks; handles cooked food & weeds", price: "~£120–220", url: "https://www.amazon.co.uk/s?k=hot+composter+insulated&tag=whattosow21-21" },
-          { name: "Compost tumbler", use: "Easy turning, faster results, rat-resistant — good for gardens", price: "~£60–140", url: "https://www.amazon.co.uk/s?k=compost+tumbler&tag=whattosow21-21" },
-          { name: "Wormery", use: "Small spaces; brilliant liquid feed and worm castings", price: "~£60–120", url: "https://www.amazon.co.uk/s?k=wormery+composting&tag=whattosow21-21" },
-          { name: "Bokashi kit (kitchen)", use: "Ferments all food waste indoors to add to a bin later", price: "~£30–60", url: "https://www.amazon.co.uk/s?k=bokashi+composting+kit&tag=whattosow21-21" },
+          { name: "'Dalek' cold compost bin", use: "Cheap, simple, reliable — compost in about a year", price: "~£55–65", pick: "Blackwall 330L Compost Converter", url: "https://www.amazon.co.uk/dp/B0030ZN72U?tag=whattosow21-21" },
+          { name: "Hot composter (insulated)", use: "Finished compost in weeks; handles cooked food & weeds", price: "~£160", pick: "Garden Gear Bio-Heat 110L thermal composter", url: "https://www.thompson-morgan.com/p/garden-gear-bioheat-composter/wkh2513TM" },
+          { name: "Compost tumbler", use: "Easy turning, faster results, rat-resistant — good for gardens", price: "~£55–60", pick: "Outsunny 160L dual-chamber tumbler", url: "https://www.amazon.co.uk/dp/B09BF6T5S8?tag=whattosow21-21" },
+          { name: "Wormery", use: "Small spaces; brilliant liquid feed and worm castings", price: "~£110", pick: "Wormcity 4-tray wormery, worms included", url: "https://www.amazon.co.uk/dp/B004F1UU8W?tag=whattosow21-21" },
+          { name: "Bokashi kit (kitchen)", use: "Ferments all food waste indoors to add to a bin later", price: "~£60", pick: "Bokashi bin set of two, with bran", url: "https://www.thompson-morgan.com/p/bokashi-bin-set-of-2-natural-composter-with-bran/bok2TM" },
         ],
       },
       {
@@ -2940,11 +2945,11 @@ export const editorialPosts: EditorialPost[] = [
         type: "table",
         content: "",
         rows: [
-          { name: "Windowsill propagator (unheated)", use: "Spring sowings in a warm room — cheapest start", price: "~£8–20", url: "https://www.amazon.co.uk/s?k=windowsill+propagator&tag=whattosow21-21" },
-          { name: "Heated propagator (thermostat)", use: "Early chillies, peppers & tomatoes; steady gentle warmth", price: "~£30–80", url: "https://www.amazon.co.uk/s?k=heated+propagator+thermostat&tag=whattosow21-21" },
-          { name: "Heat mat", use: "Warm any tray from below; pairs with your own pots", price: "~£15–35", url: "https://www.amazon.co.uk/s?k=seedling+heat+mat&tag=whattosow21-21" },
-          { name: "LED grow light (clip / adjustable)", use: "Stops seedlings going leggy on a dim sill", price: "~£20–60", url: "https://www.amazon.co.uk/s?k=full+spectrum+led+grow+light+seedlings&tag=whattosow21-21" },
-          { name: "Grow light shelf / tent", use: "Raising lots of seedlings indoors at once", price: "~£60–150", url: "https://www.amazon.co.uk/s?k=grow+light+shelf+seed+starting&tag=whattosow21-21" },
+          { name: "Windowsill propagator (unheated)", use: "Spring sowings in a warm room — cheapest start", price: "~£10", pick: "Garden Gear seed trays and lids, pack of five", url: "https://www.thompson-morgan.com/p/garden-gear-seed-trays-lids/wkj0360TM" },
+          { name: "Heated propagator (thermostat)", use: "Early chillies, peppers & tomatoes; steady gentle warmth", price: "~£50", pick: "Super 7 electric windowsill propagator", url: "https://www.thompson-morgan.com/p/super-7-electric-propagator/kww2058TM" },
+          { name: "Heat mat", use: "Warm any tray from below; pairs with your own pots", price: "~£20", pick: "Hyindoor heat mat with thermostat", url: "https://www.amazon.co.uk/dp/B0CHTSWDV6?tag=whattosow21-21" },
+          { name: "LED grow light (clip / adjustable)", use: "Stops seedlings going leggy on a dim sill", price: "~£18", pick: "45cm 18W full-spectrum LED strip light", url: "https://www.thompson-morgan.com/p/led-grow-light-45cm-18w-full-spectrum-6400k-aluminium-strip-plant-lamp-for-indoor-growing-propagation-seed-starting-herbs-salad/gprl1TM" },
+          { name: "Grow light shelf / tent", use: "Raising lots of seedlings indoors at once", price: "~£110–210", pick: "Two-tier indoor growing stand with LED lights", url: "https://www.thompson-morgan.com/p/indoor-growing-system-with-led-grow-lights-2-tier-adjustable-plant-stand-for-herbs-salad-seedlings-tomatoes-flowers/gprcindoorgrowcartTM" },
         ],
       },
       {
@@ -3007,11 +3012,11 @@ export const editorialPosts: EditorialPost[] = [
         type: "table",
         content: "",
         rows: [
-          { name: "Pop-up / small grow tunnel", use: "Beds & low rows; cheapest cover — not for exposed sites", price: "~£20–60", url: "https://www.amazon.co.uk/s?k=garden+polytunnel+grow+tunnel&tag=whattosow21-21" },
-          { name: "Walk-in polytunnel (small, ~2×3m)", use: "A proper room to grow in on a modest plot", price: "~£70–160", url: "https://www.amazon.co.uk/s?k=walk+in+polytunnel&tag=whattosow21-21" },
-          { name: "Heavy-duty allotment tunnel", use: "Year-round, wind-tough steel frame with proper doors", price: "~£200–600", url: "https://www.amazon.co.uk/s?k=heavy+duty+polytunnel+allotment&tag=whattosow21-21" },
-          { name: "Replacement cover (anti-drip)", use: "Renew the skin every ~5 years; UV-stabilised", price: "~£30–90", url: "https://www.amazon.co.uk/s?k=polytunnel+cover+replacement&tag=whattosow21-21" },
-          { name: "Ground anchor kit", use: "What keeps it earthbound in a gale — don't skip it", price: "~£15–40", url: "https://www.amazon.co.uk/s?k=polytunnel+ground+anchor+kit&tag=whattosow21-21" },
+          { name: "Pop-up / small grow tunnel", use: "Beds & low rows; cheapest cover — not for exposed sites", price: "~£20–35", pick: "GardenSkill 2m mini polytunnel", url: "https://www.thompson-morgan.com/p/gardenskill-mini-polytunnel-greenhouse-2m-long-garden-poly-grow-tunnel-cloche-for-tomato-fruit-vegetable-herbs/gpn20050TM" },
+          { name: "Walk-in polytunnel (small, ~2×3m)", use: "A proper room to grow in on a modest plot", price: "~£80–100", pick: "Garden Gear walk-in polytunnel, 2×2m or 3×2m", url: "https://www.thompson-morgan.com/p/garden-gear-walkin-polytunnel-greenhouses/g2184TM" },
+          { name: "Heavy-duty allotment tunnel", use: "Year-round, wind-tough steel frame with proper doors", price: "~£160", pick: "4×3m fully galvanised polytunnel", url: "https://www.amazon.co.uk/dp/B08JCW1WS1?tag=whattosow21-21" },
+          { name: "Replacement cover (anti-drip)", use: "Renew the skin every ~5 years; UV-stabilised", price: "~£45", pick: "FeelGoodUK replacement cover, 3×2×2m", url: "https://www.amazon.co.uk/dp/B011L1KU5G?tag=whattosow21-21" },
+          { name: "Ground anchor kit", use: "What keeps it earthbound in a gale — don't skip it", price: "~£37", pick: "Four 45cm screw-in ground anchors with wire", url: "https://www.amazon.co.uk/dp/B0CQT83QVF?tag=whattosow21-21" },
         ],
       },
       {

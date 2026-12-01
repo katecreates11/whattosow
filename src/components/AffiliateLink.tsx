@@ -98,7 +98,7 @@ export default function AffiliateLink({
 }: AffiliateLinkProps) {
   const url = affiliateUrl(href);
   const trackedMerchant =
-    merchant && merchant !== "amazon" ? merchant : merchantFromUrl(url);
+    merchant && merchant !== "amazon" ? merchant : merchantFromUrl(href);
 
   return (
     <a

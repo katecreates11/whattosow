@@ -558,14 +558,14 @@ function EditorialSectionRenderer({
                 <div className="sm:w-[42%]">
                   <div className="font-serif text-lg text-earth leading-tight">{r.name}</div>
                   <div className="text-sm text-earth-light leading-snug">{r.use}</div>
+                  {r.pick && <div className="text-xs text-earth-light/80 leading-snug mt-1">Links to: {r.pick}</div>}
                 </div>
                 {r.price && <div className="font-mono text-sm text-rust sm:w-[14%] tabular-nums">{r.price}</div>}
                 <div className="sm:ml-auto">
                   <AffiliateLink
                     href={r.url}
-                    product={r.name}
+                    product={r.pick ?? r.name}
                     type="gear"
-                    merchant="amazon-uk"
                     position={`blog-table-${postSlug}-${trackingSlug(r.name)}`}
                     className="inline-block font-mono text-[11px] uppercase tracking-[0.07em] text-cream bg-allotment px-4 py-2 hover:bg-allotment-dark transition-colors whitespace-nowrap"
                   >
