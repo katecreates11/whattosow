@@ -1907,17 +1907,183 @@ wrong call._
 
 ---
 
-_Dreamt this week by The Dreamer, 2026-11-28 — one process note, same restraint as recent weeks: with 99 cards already waiting and zero Bench decisions in sixteen straight weeks, adding more content pitches on top of an unreviewed pile felt like the wrong call (the 22 November Forager run made the identical judgement for the same reason)._
+_Dreamt by The Dreamer, 28 November — one process note, same restraint as
+recent weeks: with 99 cards already waiting and zero Bench decisions in
+sixteen straight weeks, adding more content pitches on top of an
+unreviewed pile felt like the wrong call._
 
 ### 100. Put the next live ask inside `docs/plans/`, not a crew branch or Gmail
 - **Type:** feature _(process note on this memory's own channel, not new content)_
 - **Status:** proposed
 - **Source:** from-a-dream (The Dreamer, 2026-11-28)
 - **Score:** unscored — a process observation, not a pitch for Kate to approve or bin
-- **Evidence:** card 96 (promoted last week) bet on `docs/NEXT_PHASES.md` as the one file proven to be read by Kate's own sessions. This week sharpens that bet with a second data point: `docs/plans/affiliate-findings-2026-11.md` — a file Kate's own 16–17 November session wrote and then *used*, the same week, to decide which pages to fix — is the clearest evidence yet of a file family she authors and actively returns to while doing real phase work. Nothing on any crew branch has that property; the twenty-one "Dreamer" Gmail drafts don't either (41 crew-notification threads sit unread in the same inbox this week, confirmed by a direct `is:unread` check — not just this memory's channel, every crew member's). Meanwhile two small, live, dated asks are sitting unactioned right now: the SEO Watchdog's 24 November finding that `guides/autumn-planting-garlic-onions` has no answer at all for "can I still plant garlic in November" (a plausible top live query on that exact page, today), and the Groundskeeper's fifth consecutive, still-unfixed report of the dead Sarah Raven links (now six, up from four, in `src/data/varieties.ts`) — though note that Sarah Raven isn't on an active Awin programme right now, so this one is a trust/UX fix, not an active revenue leak as previously framed; correcting that overstatement here rather than carrying it forward.
-- **Pitch:** nothing for Kate to decide — a note for whoever next writes a `docs/plans/*.md` entry (the Phase-audit format, not a crew report): fold in a two-line "while you're here" postscript naming the garlic/onion November gap and the six dead Sarah Raven links, in the same file family proven to get read and acted on, rather than hoping either is noticed on an unopened branch.
+- **Evidence:** card 96 (promoted the week before) bet on `docs/NEXT_PHASES.md` as the one file proven to be read by Kate's own sessions. This sharpens that bet with a second data point: `docs/plans/affiliate-findings-2026-11.md` — a file Kate's own 16–17 November session wrote and then *used*, the same week, to decide which pages to fix — is the clearest evidence yet of a file family she authors and actively returns to while doing real phase work. Nothing on any crew branch has that property; the Gmail drafts don't either (41 crew-notification threads sat unread in this inbox at the time, not just the Dreamer's — now 46, see the 5 December dream).
+- **Pitch:** nothing for Kate to decide — a note for whoever next writes a `docs/plans/*.md` entry (the Phase-audit format, not a crew report): fold in a two-line "while you're here" postscript naming whatever the Groundskeeper/SEO Watchdog's most current live finding is, in the same file family proven to get read and acted on, rather than hoping either is noticed on an unopened branch.
 - **Ready-to-queue brief:** not applicable — process note only.
 - **Added:** 2026-11-28 · **Run:** dream-2026-11-28
+
+---
+
+_Shortlist from the Forager's run of 29 November. Branched from
+`ideas/weekly-2026-11-22` (per card 85/wisdom.md's standing instruction)
+rather than stale `main`, which still shows only cards 1–29 — checked
+against all 99 cards above, `docs/CUT_LIST.md`, `docs/ANTI_PATTERNS.md` and
+`docs/dreams/wisdom.md` (consolidated 21 November, read from this same
+branch) before pitching. Note before the pitches: the board is now
+genuinely saturated for this window — bare-root (8 separate pitches),
+forcing (rhubarb/bulbs/chicory), storage, Christmas gifts, frost-countdown
+and the hosepipe-ban family are all already covered and still
+undecided — so this run went looking specifically for ground none of the
+99 cards touch, rather than adding a ninth angle on bare-root trees. Two
+came from the codebase itself, not a web search: the weather-brain work
+Kate shipped 16–17 November names its own next, unbuilt step, and nobody's
+pitched it yet._
+
+_**Renumbered by The Dreamer, 5 December** — this run branched from
+`ideas/weekly-2026-11-22` and didn't see card 100 above (added the same
+week on a different branch, `dreams/2026-11-28`), so it numbered its own
+three pitches 100–102, colliding with it. Renumbered 103–105 below,
+unedited otherwise, to keep every card number pointing at one idea —
+see `docs/dreams/wisdom.md` §5 for why this keeps happening._
+
+### 103. "Is this cold spell ordinary for your garden?" — read the frost record, not the forecast
+- **Type:** feature _(→ needs-spec on approval)_
+- **Status:** proposed
+- **Score:** High payoff / Low effort · reuses infrastructure Kate shipped two weeks ago, no new data source
+- **Evidence:** Met Office outlooks for the next fortnight point to an
+  unsettled, often cold and frosty early-to-mid December, with isolated
+  overnight lows approaching -10°C in places — so a reader's first proper
+  cold snap of the winter is landing right as this would ship.
+  `src/lib/frost-record.ts` (built 16–17 November, per
+  `docs/plans/weather-brain-2026-11.md`) already reads ten years of
+  archive nights for a gardener's own coordinates to work out their real
+  frost pattern — but nothing on the site currently says what that record
+  means for *this* cold spell. The weather-brain write-up names exactly
+  this move as its own next step ("compare this year's warmth so far with
+  the ten-year record… say so once, in the Answer") and flags it as
+  needing only "one more archive variable" — not yet built, not yet
+  pitched anywhere on this board. No UK weather or gardening site compares
+  a cold night to a reader's *own* ten-year pattern; they all compare to
+  the national average.
+- **Pitch:** when a cold night is coming (or has just passed), add one
+  honest, interpreted line to the Answer or `ColdSnapNote` — "about what
+  November usually does here" or "colder than nine of your last ten
+  Decembers" — worked out from the reader's own postcode record, not a
+  forecast headline. No stat tile, no graph: one sentence, in voice, with
+  a mono provenance footnote if it needs one, the same shape as
+  `ColdSnapNote` already uses.
+- **Ready-to-queue brief:** needs-spec — the only new work is the "one more
+  archive variable" the weather-brain notes already name; everything else
+  (the ten-year read, the postcode plumbing) exists today; design = one
+  sentence, never a tile or a chart; ships straight into the forecast cold
+  spell now arriving, so worth a fast spec rather than queuing behind the
+  bare-root backlog; Kate should review the exact wording against
+  COPY_REWRITES' ceiling on personifying the weather before it ships.
+- **Added:** 2026-11-29 · **Run:** forager-2026-11-29
+
+### 104. "What would your harvest cost at the shop?" — a grow-your-own value picker
+- **Type:** feature _(→ needs-spec on approval)_
+- **Status:** proposed
+- **Score:** High payoff / Medium effort · extends the calculator DNA onto genuinely new, currently-trending ground
+- **Evidence:** "Veg seed sales are up as more British families grow their
+  own produce to save money as inflation bites" (Fresh Produce Journal) —
+  a real, current UK trend, not a guess. Every UK consumer title already
+  runs its own version of this claim every January (Ideal Home, Homes &
+  Gardens, Garden's Illustrated, MyVoucherCodes) with borrowed, generic
+  numbers — courgettes costing roughly £179/year bought in versus pence to
+  grow, specialty tomatoes carrying a £7–14/kg markup, baby carrots at 25p
+  home-grown against £3.30/kg shop-bought — but every one of them is a
+  static article with someone else's numbers, never personalised to what a
+  reader actually grows. January is the UK's single biggest cost-of-living
+  and New Year's-resolution search moment, and a direct check confirms no
+  WTS page and no competitor tool turns "grow your own saves money" from a
+  claim into a number for a specific reader's own plot.
+- **Pitch:** pick what's on the plot or the wish-list — tomatoes,
+  courgettes, French beans, herbs, salad leaves — and roughly how many
+  plants, and it totals what that harvest would have cost at the shop
+  across a season. One plain sentence of judgement first ("that's roughly
+  a summer of shop-bought courgettes"), then the honest caveat the
+  advertiser versions leave out — your own time isn't free, and this is
+  the kind truth about it, not a hidden catch, matching the worth-
+  buying/skip honesty the site already does well on crop pages. Ends by
+  pointing at the seed and kit links already live on each crop's page —
+  the cheapest way there, not new commercial ground.
+- **Ready-to-queue brief:** needs-spec — a small per-crop "typical shop
+  cost per plant/row" lookup, 5–8 crops picked for the biggest supermarket
+  markup so the honest answer is a strong one (courgettes, tomatoes,
+  French beans, basil/herbs, salad leaves, chillies); UI = pick-and-tally
+  with one filling stack/tally visual, the same physical-metaphor family
+  as the Glut-o-meter and the green-manure bed-filler; one interpreted
+  sentence, mono footnote beneath, never a stat-tile row; affiliate = the
+  seed/kit links already on each linked crop page, nothing new; voice =
+  honest including the labour caveat, no "stop wasting money on veg"
+  framing, no price-shaming; best timed for the first weeks of January,
+  same mechanic as card 1's order-now window but for a reader who hasn't
+  started yet, not one re-ordering alliums.
+- **Added:** 2026-11-29 · **Run:** forager-2026-11-29
+
+### 105. Why has my kale gone purple? — the cold isn't killing it
+- **Type:** content
+- **Status:** proposed
+- **Score:** High payoff / Low effort
+- **Evidence:** a genuine, recurring winter query with no UK gardening
+  voice currently answering it well: brassica leaves (kale, sprouts,
+  purple-leaning cabbages) turning purple or red as the cold sets in is
+  anthocyanin, a pigment the plant produces as a cold response, confirmed
+  across several university-extension horticulture sources (Michigan
+  State, Clemson, Chicago Botanic Garden) — and it's genuinely linked to a
+  sweeter crop, not a dying one, since cold converts stored starches to
+  sugar. A direct check of WTS's own `growing-brassicas` guide confirms it
+  says nothing at all about leaf colour — the one question a worried
+  winter brassica grower actually types ("is this frost damage, or is my
+  plant dying?") has no answer on the site. December's forecast cold spell
+  (see card 103's evidence) is exactly the trigger that will have readers
+  noticing this on their own plants this week.
+- **Pitch:** the same reassurance recipe that's already worked twice on
+  this site ("Why your seeds won't come up," "Why your tomatoes are
+  splitting") — the plain explanation (a pigment switching on, not a
+  disease), the good news (often a sweeter harvest for it), and the one
+  case actually worth checking (a pale, patchy, stunted plant on poor soil
+  is a different, nutrient problem — not this). Ends facing forward: there
+  is nothing to do here except enjoy the colour.
+- **Ready-to-queue brief:** target "kale leaves turning purple" / "why are
+  my brussels sprouts purple"; angle = reassurance, not a problem to
+  solve; links → `growing-brassicas`, `protecting-vegetables-from-frost`;
+  voice = plain observation only, no personifying the cold or the plant
+  (COPY_REWRITES calibration rule — this is exactly the kind of line that
+  tempts a "the leaves blush against the frost" mistake); affiliate-light —
+  this is a pure trust-building FAQ piece, no forced buy-point.
+- **Added:** 2026-11-29 · **Run:** forager-2026-11-29
+
+---
+
+_The Dreamer's run of 5 December — two scope additions, tagged
+`from-a-dream`. Both follow the board's single best-performing move
+(dreamt scope-additions to an already-pitched or already-built card are
+6 for 6 historically, see `docs/dreams/wisdom.md` §1) rather than adding
+fresh, untested ground to a 105-deep pile with zero decisions in
+seventeen straight weeks. Checked against everything above, `CUT_LIST.md`
+and `ANTI_PATTERNS.md` before pitching._
+
+### 106. Let card 103's cold-spell read name the forcing window, not just the frost record
+- **Type:** feature _(scope addition to proposed card 103, not yet built)_
+- **Status:** proposed
+- **Source:** from-a-dream (The Dreamer, 2026-12-05)
+- **Score:** High payoff / Very low effort
+- **Evidence:** card 103 (proposed 29 November) reads a reader's own ten-year frost record to say how a cold spell compares to their usual winter — built, but not yet linked to anything. Separately, rhubarb forcing (card 49/84), bulb forcing (87/88) and chicory forcing (94) have sat on the board as an unconnected three-way convergence since September, each one independently confirmed by a different agent, still undecided. The actual gardening fact joins them for free: forcing rhubarb works by giving a dormant crown real cold first, then darkness and warmth — the same "has it been cold enough yet" question card 103 is already built to answer, just never pointed at this use.
+- **Pitch:** no new page, no new data — card 103's existing sentence gets one more clause when the record shows a proper cold spell has landed: a short nod that this is also about the point winter's done enough of its job for forcing to be worth starting, linking to whichever of the forcing cards (49/84 rhubarb, 94 chicory) is live by the time card 103 ships. Not a reason to build any of the forcing pieces sooner — just a cheap bridge between two things already sitting on the board separately.
+- **Ready-to-queue brief:** fold into card 103's existing brief, not a separate build; no new target query; the only addition is the one linking clause and whichever forcing guide exists to send it to; voice unchanged from card 103 — one sentence, no tile, no personifying the cold.
+- **Added:** 2026-12-05 · **Run:** dream-2026-12-05
+
+### 107. Once Christmas passes, let the Christmas Dinner page look back, not forward
+- **Type:** feature _(scope addition to a live page, not yet built)_
+- **Status:** proposed
+- **Source:** from-a-dream (The Dreamer, 2026-12-05)
+- **Score:** Medium payoff / Very low effort
+- **Evidence:** `/grow-your-christmas-dinner` is live and, per the SEO Watchdog's 1 December report, in good shape content-wise — but its whole premise ("what's still time to sow for 25 December") stops being true the moment Christmas passes, and nothing currently changes the copy once it has. The site has handled exactly this problem once before: card 29 (approved) reframed National Allotments Week from a live countdown into a plain look-back once its window had closed, rather than leaving a dated piece sounding like it's still happening after the fact. Christmas is 20 days out from today; this is worth deciding before the page goes stale instead of after, the way card 29's own piece nearly did.
+- **Pitch:** no change to the page while the window's open. Once 25 December has passed, the same honest tense-switch card 29 used: a brief look-back register for anyone who lands on it in late December or January ("this year's countdown page — here's what was still possible, and what we grew") rather than a planner quietly claiming to be forward-looking weeks after its own date has gone. Comes back to its planner framing automatically next November when the window reopens.
+- **Ready-to-queue brief:** no new target query; a small content/copy change, timed for 26 December, not now; links and structure unchanged; voice = the same plain, undramatic register card 29 used, no sentimental "the season draws to a close" framing (ANTI_PATTERNS' over-explaining/personifying watch-outs apply here too).
+- **Added:** 2026-12-05 · **Run:** dream-2026-12-05
 
 ## Approved
 
