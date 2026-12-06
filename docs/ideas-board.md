@@ -443,6 +443,51 @@ than being assumed._
   no-listicle instruction) stays as originally approved.
 - **Added:** 2026-08-15 · **Run:** dream-2026-08-15
 
+---
+
+_Shortlist from the Forager's run of 6 December — ranked best-first. Checked
+against `docs/CUT_LIST.md`, `docs/dreams/wisdom.md` and every card above
+before pitching; nothing here repeats a proposed, approved, parked or binned
+idea. The board above is almost entirely summer/autumn-dated; this run
+starts the winter season fresh, so none of it is re-pitching a stale window —
+it's genuinely new ground._
+
+### 30. Seed potatoes — order now, chit from late January
+- **Type:** monetisation
+- **Status:** proposed
+- **Score:** High payoff / Low effort
+- **Evidence:** UK seed-potato sellers (J. Parkers, Premier Seeds Direct, Simply Seed, Dobies) are already taking orders for despatch from December through March, and Suttons' own range ships by the end of January 2027. Chitting itself doesn't start until late January (Suttons, Thrive and the RHS all agree: late Jan–Feb, four to six weeks before planting, earlier in mild areas, later in cold ones). Checked `crops.ts` and the guides directory directly — WTS has no seed-potato content beyond a single tip line on the potato crop card ("Chit (sprout) seed potatoes on a windowsill..."). This is exactly card 1's shape (order now, for a sowing moment weeks away) on ground the site hasn't touched.
+- **Pitch:** a short, practical two-part piece — why ordering now matters (the good early varieties sell out, and seed potatoes are certified virus-free in a way supermarket spuds aren't), then the chitting how-to itself for when late January comes round: egg boxes or trays, eyes up, a cool bright windowsill, four to six weeks, plant once the shoots are a thumb's length. Real affiliate links to seed-potato ranges already live in the existing Suttons/Dobies relationships.
+- **Ready-to-queue brief:** target "when to order seed potatoes uk" / "how to chit seed potatoes"; angle = order now, chit later — one page, two moments; links ← potato crop page, → autumn-planting-garlic-onions (same order-ahead family); voice = practical, gently timely, no urgency theatrics; **check Awin has seed-potato ranges live at Suttons/Dobies before building**, same caveat as card 1.
+- **Added:** 2026-12-06 · **Run:** forager-2026-12-06
+
+### 31. "First Light" — a postcode-aware countdown for January's earliest starters
+- **Type:** feature _(→ needs-spec on approval)_
+- **Status:** proposed
+- **Score:** High payoff / Medium effort · extends the postcode/frost-date engine Kate has twice asked for
+- **Evidence:** chillies, aubergines and the hottest pepper varieties need sowing as early as January under heat and light to have any real chance of ripening by autumn (Gardeners' World, the RHS and Which? all confirm it — without a propagator, the safe window slips to March, and the long-season varieties lose weeks they can't get back). WTS's seed-starting guide explains the general logic in one FAQ line but treats every reader identically; nothing on the site currently tells an individual grower, at their own postcode, how many weeks of head start they actually have, or whether they've already missed the good window. Wisdom.md's single highest-confidence taste rule, twice now, is content that *uses* the postcode/frost engine rather than describing it in the abstract (cards 2 and 7) — this is that instinct applied to a feature instead of a piece of content.
+- **Pitch:** pick what you want a head start on (chillies, aubergines, sweet peas, onions from seed) and it reads the reader's postcode frost data to say plainly how many weeks they've got before sowing gets risky for a good harvest — one visual, a seed tray filling with weeks, not a form. Honest where heat is non-negotiable: hot chillies without a propagator simply won't ripen by October, and the piece should say so kindly rather than promise everyone can do everything.
+- **Ready-to-queue brief:** needs-spec — reuses the postcode/frost engine already live for the frost map and the catch-crop finder (card 17), no new data source; crop shortlist = 4–5 genuinely early starters pulled from `crops.ts` sow-indoor windows; UI = one interpreted sentence first, mono footnote beneath, a filling-tray visual, no metric tiles or chip list; **honest monetisation note: no heated propagator or grow light exists in `kit.ts` yet — first build should go affiliate-light rather than force a buy-point that isn't sourced**, same caution as card 23's apple piece.
+- **Added:** 2026-12-06 · **Run:** forager-2026-12-06
+
+### 32. The cheapest way to start an orchard — bare-root fruit, planted now
+- **Type:** monetisation
+- **Status:** proposed
+- **Score:** High payoff / Medium effort
+- **Evidence:** bare-root fruit trees and bushes are planted while dormant, November to March — cheaper than container-grown by most trade accounts, with the widest variety choice and the best chance of establishing before spring, provided the ground isn't frozen or waterlogged (Chris Bowers, Thrive, the RHS and Frank P Matthews all agree on this). WTS's `growing-fruit` guide covers soft fruit (raspberries, gooseberries, currants, rhubarb) but — checked directly — never mentions an apple, a pear, or "bare root" as a buying decision at all; the only bare-root line on the whole site is one sentence about gooseberries. A different angle to card 23 (apple ripeness, still proposed, no monetisation) — that's about when to pick; this is about when to plant and buy, and it's the site's first chance to carry any fruit-tree affiliate link at all.
+- **Pitch:** a plain, encouraging case for planting now rather than waiting for a spring container off a garden-centre shelf — why dormant planting works, what "bare root" actually means, how to plant one properly (don't let the roots dry out, firm in well, stake it), and a short, honest shortlist of what's worth starting with on an allotment-sized plot (a dwarf apple on M26 rootstock, a fan-trained plum against a fence, a single pear if there's room). Real affiliate links to a bare-root fruit supplier, checked live before building.
+- **Ready-to-queue brief:** target "when to plant fruit trees uk" / "bare root fruit trees planting season"; angle = cheaper, wider choice, right now, not "someday"; links ← growing-fruit, → preparing-your-plot-for-winter; voice = plain and encouraging, be honest that ground conditions (frozen, waterlogged) sometimes mean waiting a fortnight; **check Awin/affiliate partners stock bare-root fruit trees before building — a new commercial category for WTS.**
+- **Added:** 2026-12-06 · **Run:** forager-2026-12-06
+
+### 33. Rotation Check — a two-question "what can go here next" planner
+- **Type:** feature _(→ needs-spec on approval)_
+- **Status:** proposed
+- **Score:** Medium–high payoff / Medium effort · extends the site's calculator DNA onto January's planning mood
+- **Evidence:** multiple UK sources (the NGS, Garden Organic, Homes & Gardens) independently tell readers January is when to plan the year ahead and specifically to note where each crop goes next so a bed doesn't repeat itself — the exact job the `crop-rotation` guide already explains in prose, with its four groups (legumes, brassicas, roots, alliums & others) hand-written into the page rather than read from `crops.ts`. Kate has approved three calculator-DNA features this year for the same reason each time — they turn something a reader has to work out themselves into something they're handed — and wisdom.md names this as the crew's single most reliable move.
+- **Pitch:** two short questions — what grew in this bed last year, and the year before that — and it names the family that's safe to follow next, plainly, with the one good reason (so clubroot or white rot doesn't build up), rather than a four-year chart to study. A bed-filling visual in the site's existing physical-metaphor style, not a grid of four equal boxes.
+- **Ready-to-queue brief:** needs-spec — the four rotation groups aren't currently a field on `crops.ts` (only hardy/tender/half-hardy categories exist), so this needs a small new per-crop mapping before the UI can be built — flag this clearly as the one piece of new data work, smaller than it sounds but not zero; links → crop-rotation guide (stays the deep-dive); affiliate = the allotment planner notebook already linked from that guide; design = one named answer first, the reasoning as a quiet line beneath, no four-box grid (ANTI_PATTERNS §1).
+- **Added:** 2026-12-06 · **Run:** forager-2026-12-06
+
 ## Approved
 
 _(empty)_
