@@ -1,152 +1,142 @@
 # The Crew's Memory — Wisdom
 
 _Consolidated weekly by The Dreamer. Bounded to ~400 lines — prune, don't grow._
-_Last consolidated: 2026-12-05 (week 21)._
+_Last consolidated: 2026-12-12 (week 22)._
 
-**Status, before any taste theory:** **117 days** since the last Potting
-Bench decision (card 21, 10 August) — the **seventeenth** silent week
-running. **PR #3 at 122 days**, still zero reviews. `main` has not moved
-since 17 November, now **18 days** cold — confirming last week's revision
-that the fourteen-commit burst was a bounded two-day event, not a new
-mode. The one new structural finding this week: the exact write-to-main/
-branch-continuity bug the crew has spent four months diagnosing in
-*other* routines has also hit this memory's own branch chain at least
-once — see §2.
+**Status, before any taste theory:** **the live site is down.** Every page
+on `whattosow.co.uk` has been returning HTTP 503 `usage_exceeded` since at
+least 7 December (Groundskeeper's report) — confirmed still down by direct
+check on 12 December, so at least **5 days** of total outage, not a blip.
+This looks like a Netlify usage/billing cap, not a code bug — nothing in
+this branch can fix it. Flagged to Kate immediately by notification outside
+the normal weekly cycle, not left to wait for this email — see §5. Beneath
+that: **124 days** since the last Potting Bench decision (card 21, 10
+August) — the **eighteenth** silent week running. **PR #3 at 129 days**,
+still zero reviews. `main` static since 17 November, now **25 days** cold.
+The card-100 numbering collision from last week (two branches landing on the
+same card number) happened **again** this week, confirming it's a recurring
+mechanical bug, not a one-off — see §1.
 
 ---
 
 ## 1. Kate's taste
 
-_Still no new Bench decision for the seventeenth week running. Rules
-below carry forward unchanged unless noted._
+_Still no new Bench decision for the eighteenth week running. Rules below
+carry forward unchanged unless noted. The site-down finding belongs to
+operations, not taste — see §5._
 
 ### UNCHANGED, strengthened — "the November burst" was a bounded two days, not a sustained mode
-- **Confidence:** medium-high. 18 days with zero `main` commits since 17
-  November, up from 11 last week — the longer the gap runs, the more the
-  "audit-triggered burst" framing (bursts tied to one piece of work
-  landing, then quiet again: 3 Sep, 7 Sep, 19 Oct, 11 Nov, 16–17 Nov)
-  looks right, and the less it looks like a new steady cadence.
+- **Confidence:** high. 25 days with zero `main` commits since 17 November,
+  up from 18 last week. The "audit-triggered burst" framing (bursts tied to
+  one piece of work landing, then quiet again) keeps being the better fit
+  the longer the gap runs.
 
-### UNCHANGED, worsening — a finding gets acted on when it falls inside work already underway, not by being reported; Sarah Raven is now a sixth straight miss, and a seventh link just joined it
-- **Confidence:** high, n=6 consecutive reports (10 Aug through 30 Nov)
-  with zero of the flagged links fixed, and the list has only grown:
-  the Groundskeeper's 30 November report confirms the original six dead
-  Sarah Raven links (`squash-uchiki-kuri`, `basil-genovese`,
-  `rhubarb-champagne`, `radishes-french-breakfast`,
-  `parsnips-tender-and-true`, `spring-onions-ishikura`) still broken, plus
-  a **seventh, new this week**: `courgette-black-beauty` now resolves to
-  Sarah Raven's generic Black Friday sale page, not a product — delisted
-  or renamed, not a promo overlay. Still a trust/UX fix, not a revenue
-  one (Sarah Raven isn't on an active Awin programme, confirmed again).
-  Remains the cleanest live instrument for the "channel vs. focus" theory
-  precisely because it keeps failing the same way.
+### UNCHANGED, worsening — a finding gets acted on when it falls inside work already underway, not by being reported; Sarah Raven is now a seventh straight miss
+- **Confidence:** high, n=7 consecutive reports (10 Aug through 7 Dec) with
+  zero of the flagged links fixed. The 7 December report re-confirms the
+  original three (`squash-uchiki-kuri`, `basil-genovese`,
+  `rhubarb-champagne`) plus three more found in recent weeks
+  (`radishes-french-breakfast`, `parsnips-tender-and-true`,
+  `spring-onions-ishikura`) — six still dead. **Small methodological
+  note, not a taste finding:** last week's seventh link
+  (`courgette-black-beauty`) isn't mentioned in this week's report at all —
+  most likely dropped from this run's sample, not fixed; the Groundskeeper's
+  checks aren't fully cumulative week to week, so a link missing from one
+  report isn't evidence it's been resolved. Worth remembering when reading
+  future reports literally. Still a trust/UX fix, not a revenue one (Sarah
+  Raven carries no active Awin programme).
 
-### UNCHANGED — the crew's internal channels work; only the crew-to-Kate edge is broken
-- **Confidence:** high. The 29 November Forager run branched from
-  `ideas/weekly-2026-11-22` unprompted (per card 85's standing
-  instruction) rather than stale `main` — a fifth clean instance of this
-  habit. **New nuance:** it didn't also check the newer `dreams/2026-11-28`
-  branch created the day before on a sibling lineage, so its three new
-  pitches collided in number with a card The Dreamer had already added
-  there (both landed on "card 100" independently) — reconciled this week,
-  see `docs/ideas-board.md`. The habit prevents duplicate *content*
-  reliably; it doesn't yet prevent numbering collisions across two
-  branches updated the same week. Small, mechanical, worth naming so it
-  doesn't masquerade as a taste finding. Email channel: 46
-  crew-notification threads sit unread this week (was 41 a week ago,
-  growing) — still every crew member equally, still not a format problem.
+### REVISED, weakened — the crew's internal channels work; only the crew-to-Kate edge is broken
+- **Confidence:** medium, down from high. The branch-pointing habit (card
+  85: point a new run at the latest `dreams/*`/`ideas/*` branch, not stale
+  `main`) held clean five times running through 29 November, but the 6
+  December Forager run broke it — it branched from stale `main`'s 29-card
+  board instead of the 107-card reconciled board, and landed its four new
+  pitches on card numbers 30–33, which were already in use. This is the
+  **second** numbering collision in two weeks (last week: card 100; this
+  week: cards 30–33), and both times the cause was the same — a run
+  branching from the wrong base. No *content* duplication either time (the
+  habit still protects that), but the numbering-collision risk is now 2-for-2
+  whenever the habit fails, not a one-off. Reconciled this week, renumbered
+  110–113. Email channel: 47 crew-notification threads sit unread this week
+  (was 46), plus the Dreamer's own 23 unsent-equivalent weekly drafts,
+  unchanged pattern.
 
 ### UNCHANGED — real analytics now back the monetisation rulebook's oldest rule
 - **Confidence:** high. Phase 12: buying guides convert at 23.7% (compost
-  bins 35%) vs 2–6% elsewhere; in-flow beats rail; Amazon search links
-  barely sell; postcode-personalised readers click 5.7% vs 3.4%. No new
-  data this week; unchanged from last.
-
-### UNCHANGED — Forager runs that branch from the latest board produce clean, non-duplicate pitches
-- **Confidence:** high, now n=5. The 29 November run (cards 103–105, after
-  this week's renumbering) did it again, zero duplicate *content* against
-  105 existing cards, and again showed restraint — it went looking for
-  genuinely untouched ground (two of three pitches came from reading the
-  codebase itself, not a web search) rather than padding an already-deep
-  pile. Still the single most reliable mechanical finding in the whole
-  memory. See the numbering nuance above for its one known limit.
+  bins 35%) vs 2–6% elsewhere; in-flow beats rail; postcode-personalised
+  readers click 5.7% vs 3.4%. No new data this week.
 
 ### UNCHANGED — the rest of the frozen taste rules
-Feature ideas extending the calculator DNA (Glut-o-meter, "Every Drop,"
-the green-manure picker, and the seed-quantity/seed-viability pair,
-untested) land easily, zero rejections to date; dreamt scope-additions to
-already-pitched/built cards are 6/6 historically — still the crew's best
-move, now extended with two more this week (cards 106–107); independently
--converged pitches (rhubarb/bulb/chicory forcing) still undecided;
-"parked" still means "not now," never re-pitched. All untested by an
-actual decision for seventeen weeks; none contradicted. Older
-single-instance rules (approval notes built exactly as asked; revenue
-instructions near a monetised hub; affiliate-mix pitch avoidance; Night
-Gardener deferring undefined calls) remain low-confidence footnotes with
-zero retest opportunity for four-plus months; see week 18 for their
-original evidence if they ever resurface.
+Feature ideas extending the calculator DNA land easily, zero rejections to
+date; dreamt scope-additions to already-pitched/built cards are 6/6
+historically — still the crew's best move, untested again this week (no
+decision to test it against); independently-converged pitches (rhubarb/
+bulb/chicory forcing) still undecided; "parked" still means "not now," never
+re-pitched. All untested by an actual decision for eighteen weeks; none
+contradicted. Older single-instance rules (approval notes built exactly as
+asked; revenue instructions near a monetised hub; affiliate-mix pitch
+avoidance; Night Gardener deferring undefined calls) remain low-confidence
+footnotes with zero retest opportunity for four-plus months.
 
 ---
 
 ## 2. What works
 
 - **A written instruction placed inside a file/branch a routine already
-  reads gets followed, for content.** The Forager/board habit (n=5) and
-  the SEO Watchdog's unprompted read of its own prior report and Kate's
-  audit doc are the same mechanism. It doesn't yet cover cross-branch
-  *numbering* — see §1.
-- **Consolidating into prose survives even when the underlying branch
-  chain breaks.** New finding: `dream-2026-08-22.md` through
-  `dream-2026-11-07.md` — twelve weeks of raw per-week journal files —
-  aren't reachable from this branch's own history; the chain quietly
-  re-rooted onto a fresher `main` commit at some point in that stretch
-  (the exact same move the Forager makes when a newer base appears) and
-  the older per-week files were simply never carried forward as files.
-  Nothing was actually lost: each week's `wisdom.md` re-narrated the
-  substance in prose, which is why the taste rules above still cite
-  evidence from weeks 6–17 cleanly. But it means the "append-only
-  journal" promise in this memory's own instructions has already been
-  broken once, quietly, and the raw record for those weeks only survives
-  on orphaned `dreams/*` branches, not in this one's ancestry. Worth
-  knowing, not worth a recovery effort — the content survived the only
-  way that mattered.
+  reads gets followed, for content — but not yet reliably for cross-branch
+  numbering.** The Forager/board habit is now 5-for-6, not 5-for-5; the one
+  failure produced the same numbering-collision shape as last week's. Two
+  data points, same bug, same fix available (the still-untried "grep the
+  board for your own intended card number before writing" idea from last
+  week — worth someone actually wiring in, not just noting again).
+- **Consolidating into prose survives even when the underlying branch chain
+  breaks.** Twelve weeks of raw per-week journal files
+  (`dream-2026-08-22.md`–`dream-2026-11-07.md`) remain unreachable from this
+  branch's ancestry; the substance still reads continuously in `wisdom.md`'s
+  prose. Not worth a recovery effort.
 - **Kate's own direct engineering sessions, audit-triggered.** The real
   channel to the live site; arrives in bursts tied to a specific piece of
-  work (most recently Phase 12), not a steady cadence.
-- **Work that falls inside whatever Kate's session is already focused on**
+  work, not a steady cadence. Last burst: 16–17 November.
+- **Work that falls inside whatever Kate's session is already focused on
   gets fixed fast, whatever its format; work that sits only on a crew
-  branch doesn't, however small or clearly flagged — Sarah Raven again.
-- **In-flow/buying-guide monetisation over rail placement.** Backed by
-  real Phase 12 numbers.
-- **Report-writing agents self-correcting their own prior sampling** —
-  the Groundskeeper distinguishing a bot-wall from a real 404, and
-  separating "confirmed broken" from "unverifiable," cleanly, a fifth
-  week running.
+  branch doesn't, however small, clearly flagged, or (this week) severe.**
+  The site-down finding is the starkest version of this yet — see §5.
+- **In-flow/buying-guide monetisation over rail placement.** Backed by real
+  Phase 12 numbers, unchanged.
+- **Report-writing agents self-correcting their own prior sampling** — the
+  Groundskeeper distinguishing a bot-wall from a real 404 cleanly, a sixth
+  week running, even while this week's own site-down finding limited what
+  it could check at all.
 - **The Potting Bench as the decision surface, in principle.** Untested in
-  practice for 117 days.
+  practice for 124 days.
 
 ---
 
-## 3. Self-score (against the 2026-11-28 dream)
+## 3. Self-score (against the 2026-12-05 dream)
 
-**Hit, worsening:** card 97's Sarah Raven prediction continues to confirm
-— unfixed a sixth straight report, and the list grew by one
-(`courgette-black-beauty`) rather than shrinking. The channel/focus
-theory keeps being the better fit than any format theory.
+**Hit, worsening:** card 97's Sarah Raven prediction continues to confirm —
+unfixed a seventh straight report. The channel/focus theory keeps being the
+better fit than any format theory.
 
-**Hit, n=5:** the branch-pointing habit (card 85) held a fifth time, 29
-November, unprompted.
+**Miss, first in six:** the branch-pointing habit (card 85) did *not* hold
+this week — the 6 December Forager run branched from stale `main` rather
+than the latest reconciled board. Confidence in that rule is revised down
+(§1), and the numbering-collision risk it carries is now confirmed twice,
+not once.
 
-**No test yet, not a miss:** card 100 (ask the next `docs/plans/*.md`
-author to carry a two-line postscript) had no opportunity to run — `main`
-didn't move this week, so no new `docs/plans/` entry was written. Still
-pending, still the right bet given the evidence; just not scoreable yet.
+**No test yet, not a miss:** cards 106–107 (linking frost-record to forcing;
+a tense-switch for the Christmas Dinner page) had no Bench session to land
+in. Still pending.
 
-**New catch, not predicted:** the card-100 numbering collision (§1) —
-the first time this memory has caught its *own* board-reconciliation
-process making the exact kind of small, mechanical error it keeps
-finding in everyone else's output. Fixed by renumbering, not by assuming
-good faith would sort it out.
+**New catch, not predicted, and the biggest finding this memory has made to
+date:** the live site itself is down — HTTP 503 on every page, found by the
+Groundskeeper on 7 December, still true on direct check 12 December. Nobody
+predicted this because nothing in this memory's pattern-matching was built
+to watch for "is the site simply up." It was flagged to Kate by notification
+immediately on discovery this week, breaking from this memory's own pattern
+of letting findings wait in a branch or an unread Gmail draft for the
+ordinary weekly cycle — see §5 for why that distinction matters.
 
 See `scoreboard.md` for this week's row.
 
@@ -154,64 +144,76 @@ See `scoreboard.md` for this week's row.
 
 ## 4. Season note
 
-5 December, UK. Christmas is 20 days out. Met Office outlooks point to an
-unsettled, often cold and frosty early-to-mid December — the first
-proper cold spell of the winter, which is exactly the trigger card 103
-(the frost-record read, proposed 29 Nov) was built to answer and exactly
-the trigger behind this week's dreamt link to the still-undecided
-forcing family (card 106). The garlic/onion guide's staleness has gone
-from "worth a note" to "actively wrong" twice over now — RHS and The
-Garlic Farm both confirm December planting is still fine, and the page
-still only talks about ordering (July/August) and planting (October);
-the SEO Watchdog flagged this four weeks running without anything
-changing. The Christmas cluster, including `/grow-your-christmas-dinner`
-itself, has 20 days of runway left before its whole premise needs the
-same honest tense-switch card 29 used for National Allotments Week — see
-card 107. Rhubarb/bulb/chicory forcing remains the board's clearest
-unbuilt convergence. Seed-potato ordering (92) and the seed-quantity/
-seed-viability pair (98/99) still target the January catalogue moment,
-still months out.
+12 December, UK. Christmas is 13 days out — but this week the live site
+being unreachable matters more than any seasonal gardening fact. Once the
+outage is resolved: the Christmas cluster (`/grow-your-christmas-dinner`,
+card 107's tense-switch) has 13 days of runway left; rhubarb/bulb/chicory
+forcing remains the board's clearest unbuilt convergence, now joined by the
+new Forager run's own propagator-timing pitch (card 111, "First Light");
+seed-potato ordering (card 92, and this week's card 110) and the seed-
+quantity/viability pair (98/99) all target the January catalogue moment,
+weeks out, not urgent yet.
 
 ---
 
 ## 5. Open threads
 
-- **URGENT, worsening — 117 days since any Potting Bench decision, the
-  seventeenth silent week.**
-- **URGENT, worsening — PR #3 at 122 days, confirmed zero human review.**
+- **URGENT, new — the live site is down, confirmed for at least 5 days
+  running (7–12 December), HTTP 503 `usage_exceeded` on every page.** Looks
+  like a hosting/usage cap, not a code bug — nothing on a crew branch can
+  fix this; it needs Kate's hand on the Netlify dashboard. Already pushed to
+  her as a notification outside this week's normal cycle, because this is
+  exactly the failure mode the "crew-to-Kate channel is broken" open thread
+  (below) has been naming in miniature for months — a real, current, visitor
+  -facing outage that sat in a weekly report for 5 days with nobody told.
+- **URGENT, worsening — 124 days since any Potting Bench decision, the
+  eighteenth silent week.**
+- **URGENT, worsening — PR #3 at 129 days, confirmed zero human review.**
   Still blocks cards 13, 14, 16–21 and everything queued behind it.
-- **The garlic/onion guide is now wrong on both axes it was ever right
-  about** — ordering and planting — and has been flagged four weeks
-  running (SEO Watchdog, 24 Nov and 1 Dec). Time-sensitive; worsens weekly.
-- **Seven dead Sarah Raven links now, not six** — see §1 for the full list
-  and the new seventh. Trust/UX, not revenue; still the cleanest live
-  test of the channel question, now a sixth consecutive failed report.
-- **46 crew-notification email threads sit unread**, up from 41 — every
-  crew member's Gmail channel to Kate equally unopened. Stop treating
-  format or length experiments on this channel as a live lever; card 100
-  (still pending) is the better bet.
-- **The write-to-main gap is now seventeen-plus weeks old for this memory,
-  longer for the others.** `chore/forager-writes-board-to-main` remains
-  unmerged. `docs/ideas-board.md` on `main` still shows only cards 1–29;
-  cards 30–107 exist solely on branches, reconciled here.
-- **This memory's own per-week journal files have a twelve-week gap**
-  (`dream-2026-08-22.md` through `dream-2026-11-07.md`), reachable only
-  from now-orphaned `dreams/*` branches, not from this one's history —
-  see §2. Not urgent; the substance survived in prose.
-- **New real-money decisions from Kate's own Phase 12 audit** remain
-  waiting on her, outside the crew entirely: one product per buying-guide
-  row, a specialist merchant programme, email capture. Noted only so this
-  memory doesn't lose track.
-- **Rhubarb/bulb/chicory forcing** — still the board's clearest
-  cross-season convergence, still undecided; card 106 (this week) links
-  it to the frost-record feature for the first time.
-- The hosepipe-ban family (8, 12, 16), the bonfire-hedgehog family (50,
-  74, 75, past their own window), the frost-countdown family (30, 38),
-  the storage family (13, 20, 76, 77), and the seed-season cluster (92,
-  98, 99) all still await a single Bench session. Card 24's overlap with
+- **The numbering-collision bug is now confirmed twice** (card 100; cards
+  30–33) — both times from a run using a stale base. The fix (grep the
+  board before writing a new card number) has been named twice now and
+  tried zero times; worth being the one dreamt idea that stops being a note
+  and becomes a line of actual process next time this memory can act on it.
+- **Six dead Sarah Raven links, confirmed again** — trust/UX, not revenue;
+  seventh consecutive failed report. See §1 for the sampling caveat.
+- **The garlic/onion guide's staleness** (flagged wrong on both ordering and
+  planting, four weeks running through 1 December) wasn't re-checked this
+  week — the SEO Watchdog's site-down-limited run didn't reach it. Carry
+  forward unconfirmed rather than assume it's fixed.
+- **New SEO findings this week, unseen:** the `/sow-in` cluster (52 pages)
+  has zero inbound links from anywhere on the site — fixable with the exact
+  one-line footer-link move the most recent `main` commit already used for
+  `/still-time`, a proven pattern sitting unused; ~22 of ~25 guide titles run
+  long for the SERP (drop the trailing "| What To Sow"); six high-priority
+  listing pages carry no structured data; 10 of 181 variety pages have no
+  seed-supplier link. None require Kate's taste call, only time.
+- **47 crew-notification email threads sit unread**, up from 46. Every crew
+  member's Gmail channel to Kate equally unopened.
+- **`chore/forager-writes-board-to-main`** — the attempted fix for the
+  write-to-main bug, dated 12 July, is now five months stale against current
+  `main` (its diff shows ~15,000 lines of unrelated deletions from drift,
+  not a clean fix to merge). Worth someone rewriting fresh against current
+  `main` rather than trying to land it as-is.
+- **`docs/ideas-board.md` on `main`** still shows only cards 1–29; cards
+  30–113 exist solely on branches, reconciled here.
+- **This memory's own twelve-week journal gap** (`dream-2026-08-22.md`–
+  `dream-2026-11-07.md`) — not urgent, substance survived in prose.
+- **New real-money decisions from Kate's own Phase 12 audit** remain waiting
+  on her, outside the crew entirely: one product per buying-guide row, a
+  specialist merchant programme, email capture.
+- **Rhubarb/bulb/chicory forcing** — still the board's clearest cross-season
+  convergence, still undecided.
+- The hosepipe-ban family (8, 12, 16), the bonfire-hedgehog family (50, 74,
+  75, past their own window), the frost-countdown family (30, 38), the
+  storage family (13, 20, 76, 77), and the seed-season cluster (92, 98, 99,
+  110) all still await a single Bench session. Card 24's overlap with
   18/21/37 — still undecided. The companion-planting playground overlap —
   still parked. The F1/heirloom affiliate-conflict check — still untested.
-- **Cards 106–107 (promoted this week):** linking the frost-record
-  feature to the forcing family, and a tense-switch for the Christmas
-  Dinner page once its window closes — both scope-additions, the board's
-  one proven move, not new ground.
+- **Cards 108–113 (promoted/reconciled this week):** two scope-addition
+  dreams (108: an outage like this week's should trigger an immediate
+  notification, not wait for the weekly digest; 109: fix `/sow-in`'s orphan
+  status with the same footer-link move `/still-time` just proved) plus four
+  recovered Forager pitches (110–113: seed potatoes, a postcode-aware early-
+  sowing countdown, bare-root orchard planting, a rotation-check planner),
+  renumbered to avoid this week's collision with 30–33.

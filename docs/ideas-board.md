@@ -2085,6 +2085,71 @@ and `ANTI_PATTERNS.md` before pitching._
 - **Ready-to-queue brief:** no new target query; a small content/copy change, timed for 26 December, not now; links and structure unchanged; voice = the same plain, undramatic register card 29 used, no sentimental "the season draws to a close" framing (ANTI_PATTERNS' over-explaining/personifying watch-outs apply here too).
 - **Added:** 2026-12-05 · **Run:** dream-2026-12-05
 
+---
+
+_The Dreamer's run of 12 December — two scope-additions, tagged
+`from-a-dream`, plus four pitches recovered from the 6 December Forager run
+(`ideas/weekly-2026-12-06`), which branched from stale `main`'s 29-card
+board rather than the latest reconciled board and so landed its own numbers
+30–33 on cards already in use above. No content collided, only the
+numbers — renumbered 110–113 here, otherwise unedited._
+
+### 108. When a routine finds the live site itself down, say so immediately — not in next week's digest
+- **Type:** feature _(process note — a crew-notification rule, not site content)_
+- **Status:** proposed
+- **Source:** from-a-dream (The Dreamer, 2026-12-12)
+- **Score:** High payoff / Very low effort
+- **Evidence:** the Groundskeeper's 7 December report found every page on `whattosow.co.uk` returning HTTP 503 `usage_exceeded` — the whole site unreachable to every visitor. That finding then sat exactly where every other Groundskeeper/SEO/Forager finding has sat for months: on an unmerged branch, inside a Gmail thread that joins forty-odd others already unread. A direct check five days later, 12 December, found the outage still live. The crew's "report and wait for the weekly read" channel has been shown, repeatedly, not to reach Kate on its own (see `docs/dreams/wisdom.md` §1, the Sarah Raven case) — this week showed what that gap costs when the finding is the whole site rather than one dead link.
+- **Pitch:** no new page, no new design. A plain rule for any routine that checks the live site: if the homepage itself doesn't return a normal response, that's not a line item in this week's report — it's worth surfacing on its own, the moment it's found, the way this week's outage was pushed to Kate directly rather than left for this email.
+- **Ready-to-queue brief:** not content — a standing instruction for the Groundskeeper/SEO Watchdog's own write-up: a failed homepage check gets named first and separately, not folded into the usual ranked list; no new target query, no new build.
+- **Added:** 2026-12-12 · **Run:** dream-2026-12-12
+
+### 109. Fix `/sow-in`'s orphan status with the exact move that just worked on `/still-time`
+- **Type:** feature _(scope addition — a one-line internal-linking fix, not new content)_
+- **Status:** proposed
+- **Source:** from-a-dream (The Dreamer, 2026-12-12)
+- **Score:** High payoff / Very low effort
+- **Evidence:** the SEO Watchdog's 8 December report found `/sow-in` (the city-pages index, sitemap priority 0.8) and its 51 children have zero inbound links from anywhere on the site except the XML sitemap — the classic "discovered, not indexed" shape `docs/CUT_LIST.md` §4 already worried about. The same report names its own precedent: the most recent `main` commit (`31b96f0`) added a footer link for the identically orphaned `/still-time` page, days earlier, for the same reason.
+- **Pitch:** add `/sow-in` to the footer alongside `/calendar` and `/frost-map` (`src/components/Footer.tsx`) — the same single-line fix just proven on `/still-time`, applied to the next page with the same problem. No new design decision, no new copy voice to invent.
+- **Ready-to-queue brief:** a one-line change to `Footer.tsx`; no new target query; a deeper pass (contextual links from relevant crop/guide pages to the reader's nearest city) can follow later but isn't needed for this fix to earn its place.
+- **Added:** 2026-12-12 · **Run:** dream-2026-12-12
+
+### 110. Seed potatoes — order now, chit from late January
+- **Type:** monetisation
+- **Status:** proposed
+- **Score:** High payoff / Low effort
+- **Evidence:** UK seed-potato sellers (J. Parkers, Premier Seeds Direct, Simply Seed, Dobies) are already taking orders for despatch from December through March, and Suttons' own range ships by the end of January 2027. Chitting itself doesn't start until late January (Suttons, Thrive and the RHS all agree: late Jan–Feb, four to six weeks before planting, earlier in mild areas, later in cold ones). Checked `crops.ts` and the guides directory directly — WTS has no seed-potato content beyond a single tip line on the potato crop card ("Chit (sprout) seed potatoes on a windowsill..."). This is exactly card 1's shape (order now, for a sowing moment weeks away) on ground the site hasn't touched.
+- **Pitch:** a short, practical two-part piece — why ordering now matters (the good early varieties sell out, and seed potatoes are certified virus-free in a way supermarket spuds aren't), then the chitting how-to itself for when late January comes round: egg boxes or trays, eyes up, a cool bright windowsill, four to six weeks, plant once the shoots are a thumb's length. Real affiliate links to seed-potato ranges already live in the existing Suttons/Dobies relationships.
+- **Ready-to-queue brief:** target "when to order seed potatoes uk" / "how to chit seed potatoes"; angle = order now, chit later — one page, two moments; links ← potato crop page, → autumn-planting-garlic-onions (same order-ahead family); voice = practical, gently timely, no urgency theatrics; **check Awin has seed-potato ranges live at Suttons/Dobies before building**, same caveat as card 1. Note: overlaps card 92 (also seed-potato ordering) — worth Kate deciding whether these fold into one card rather than shipping twice.
+- **Added:** 2026-12-06 · **Run:** forager-2026-12-06
+
+### 111. "First Light" — a postcode-aware countdown for January's earliest starters
+- **Type:** feature _(→ needs-spec on approval)_
+- **Status:** proposed
+- **Score:** High payoff / Medium effort · extends the postcode/frost-date engine Kate has twice asked for
+- **Evidence:** chillies, aubergines and the hottest pepper varieties need sowing as early as January under heat and light to have any real chance of ripening by autumn (Gardeners' World, the RHS and Which? all confirm it — without a propagator, the safe window slips to March, and the long-season varieties lose weeks they can't get back). WTS's seed-starting guide explains the general logic in one FAQ line but treats every reader identically; nothing on the site currently tells an individual grower, at their own postcode, how many weeks of head start they actually have, or whether they've already missed the good window. Wisdom.md's single highest-confidence taste rule, twice now, is content that *uses* the postcode/frost engine rather than describing it in the abstract (cards 2 and 7) — this is that instinct applied to a feature instead of a piece of content.
+- **Pitch:** pick what you want a head start on (chillies, aubergines, sweet peas, onions from seed) and it reads the reader's postcode frost data to say plainly how many weeks they've got before sowing gets risky for a good harvest — one visual, a seed tray filling with weeks, not a form. Honest where heat is non-negotiable: hot chillies without a propagator simply won't ripen by October, and the piece should say so kindly rather than promise everyone can do everything.
+- **Ready-to-queue brief:** needs-spec — reuses the postcode/frost engine already live for the frost map and the catch-crop finder (card 17), no new data source; crop shortlist = 4–5 genuinely early starters pulled from `crops.ts` sow-indoor windows; UI = one interpreted sentence first, mono footnote beneath, a filling-tray visual, no metric tiles or chip list; **honest monetisation note: no heated propagator or grow light exists in `kit.ts` yet — first build should go affiliate-light rather than force a buy-point that isn't sourced**, same caution as card 23's apple piece.
+- **Added:** 2026-12-06 · **Run:** forager-2026-12-06
+
+### 112. The cheapest way to start an orchard — bare-root fruit, planted now
+- **Type:** monetisation
+- **Status:** proposed
+- **Score:** High payoff / Medium effort
+- **Evidence:** bare-root fruit trees and bushes are planted while dormant, November to March — cheaper than container-grown by most trade accounts, with the widest variety choice and the best chance of establishing before spring, provided the ground isn't frozen or waterlogged (Chris Bowers, Thrive, the RHS and Frank P Matthews all agree on this). WTS's `growing-fruit` guide covers soft fruit (raspberries, gooseberries, currants, rhubarb) but — checked directly — never mentions an apple, a pear, or "bare root" as a buying decision at all. A different angle to card 23 (apple ripeness, still proposed, no monetisation) — that's about when to pick; this is about when to plant and buy. Note: overlaps the existing bare-root family (cards 36, 39, 47, 48, 52, 57, 59) quite closely — worth Kate deciding whether this folds into that already-large family rather than becoming a ninth bare-root pitch.
+- **Pitch:** a plain, encouraging case for planting now rather than waiting for a spring container off a garden-centre shelf — why dormant planting works, what "bare root" actually means, how to plant one properly (don't let the roots dry out, firm in well, stake it), and a short, honest shortlist of what's worth starting with on an allotment-sized plot (a dwarf apple on M26 rootstock, a fan-trained plum against a fence, a single pear if there's room). Real affiliate links to a bare-root fruit supplier, checked live before building.
+- **Ready-to-queue brief:** target "when to plant fruit trees uk" / "bare root fruit trees planting season"; angle = cheaper, wider choice, right now, not "someday"; links ← growing-fruit, → preparing-your-plot-for-winter; voice = plain and encouraging, be honest that ground conditions (frozen, waterlogged) sometimes mean waiting a fortnight; **check Awin/affiliate partners stock bare-root fruit trees before building — a new commercial category for WTS.**
+- **Added:** 2026-12-06 · **Run:** forager-2026-12-06
+
+### 113. Rotation Check — a two-question "what can go here next" planner
+- **Type:** feature _(→ needs-spec on approval)_
+- **Status:** proposed
+- **Score:** Medium–high payoff / Medium effort · extends the site's calculator DNA onto January's planning mood
+- **Evidence:** multiple UK sources (the NGS, Garden Organic, Homes & Gardens) independently tell readers January is when to plan the year ahead and specifically to note where each crop goes next so a bed doesn't repeat itself — the exact job the `crop-rotation` guide already explains in prose, with its four groups (legumes, brassicas, roots, alliums & others) hand-written into the page rather than read from `crops.ts`. Kate has approved calculator-DNA features before for the same reason each time — they turn something a reader has to work out themselves into something they're handed.
+- **Pitch:** two short questions — what grew in this bed last year, and the year before that — and it names the family that's safe to follow next, plainly, with the one good reason (so clubroot or white rot doesn't build up), rather than a four-year chart to study. A bed-filling visual in the site's existing physical-metaphor style, not a grid of four equal boxes.
+- **Ready-to-queue brief:** needs-spec — the four rotation groups aren't currently a field on `crops.ts` (only hardy/tender/half-hardy categories exist), so this needs a small new per-crop mapping before the UI can be built — flag this clearly as the one piece of new data work, smaller than it sounds but not zero; links → crop-rotation guide (stays the deep-dive); affiliate = the allotment planner notebook already linked from that guide; design = one named answer first, the reasoning as a quiet line beneath, no four-box grid (ANTI_PATTERNS §1).
+- **Added:** 2026-12-06 · **Run:** forager-2026-12-06
+
 ## Approved
 
 _(empty)_
