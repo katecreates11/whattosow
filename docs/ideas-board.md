@@ -2104,14 +2104,14 @@ numbers — renumbered 110–113 here, otherwise unedited._
 - **Ready-to-queue brief:** not content — a standing instruction for the Groundskeeper/SEO Watchdog's own write-up: a failed homepage check gets named first and separately, not folded into the usual ranked list; no new target query, no new build.
 - **Added:** 2026-12-12 · **Run:** dream-2026-12-12
 
-### 109. Fix `/sow-in`'s orphan status with the exact move that just worked on `/still-time`
-- **Type:** feature _(scope addition — a one-line internal-linking fix, not new content)_
+### 109. Fix `/sow-in`'s orphan status — a contextual link, not the footer
+- **Type:** feature _(scope addition — a small internal-linking fix, not new content)_
 - **Status:** proposed
-- **Source:** from-a-dream (The Dreamer, 2026-12-12)
+- **Source:** from-a-dream (The Dreamer, 2026-12-12; corrected 2026-12-19)
 - **Score:** High payoff / Very low effort
-- **Evidence:** the SEO Watchdog's 8 December report found `/sow-in` (the city-pages index, sitemap priority 0.8) and its 51 children have zero inbound links from anywhere on the site except the XML sitemap — the classic "discovered, not indexed" shape `docs/CUT_LIST.md` §4 already worried about. The same report names its own precedent: the most recent `main` commit (`31b96f0`) added a footer link for the identically orphaned `/still-time` page, days earlier, for the same reason.
-- **Pitch:** add `/sow-in` to the footer alongside `/calendar` and `/frost-map` (`src/components/Footer.tsx`) — the same single-line fix just proven on `/still-time`, applied to the next page with the same problem. No new design decision, no new copy voice to invent.
-- **Ready-to-queue brief:** a one-line change to `Footer.tsx`; no new target query; a deeper pass (contextual links from relevant crop/guide pages to the reader's nearest city) can follow later but isn't needed for this fix to earn its place.
+- **Evidence:** the SEO Watchdog's 8 December report found `/sow-in` (the city-pages index, sitemap priority 0.8) and its 51 children have zero inbound links from anywhere on the site except the XML sitemap — the classic "discovered, not indexed" shape `docs/CUT_LIST.md` §4 already worried about. **Correction, 19 December:** this card originally pitched the footer-link move that just worked on `/still-time` — but the SEO Watchdog's 15 December report caught that `src/app/search-console-readiness.test.ts:118-126` explicitly asserts the footer must **not** contain `href="/sow-in"` (or `/still-time` or `/print`), a deliberate guard, not an oversight. The footer route would fail CI. Corrected here before Kate could approve a fix that doesn't build.
+- **Pitch:** a contextual link instead — e.g. "or browse by city" next to the postcode tool on the homepage (`src/app/page.tsx`, near the postcode copy around lines 282/312), or inside the header's location menu. One link in from a page Google already crawls often still fixes the whole cluster's discoverability, without touching the guarded footer.
+- **Ready-to-queue brief:** a small change to `src/app/page.tsx` (or the header location menu); no new target query; a deeper pass (contextual links from relevant crop/guide pages to the reader's nearest city) can follow later but isn't needed for this fix to earn its place; **whoever builds this should re-check `search-console-readiness.test.ts` first, not assume this correction is the last word on what it guards.**
 - **Added:** 2026-12-12 · **Run:** dream-2026-12-12
 
 ### 110. Seed potatoes — order now, chit from late January
@@ -2149,6 +2149,74 @@ numbers — renumbered 110–113 here, otherwise unedited._
 - **Pitch:** two short questions — what grew in this bed last year, and the year before that — and it names the family that's safe to follow next, plainly, with the one good reason (so clubroot or white rot doesn't build up), rather than a four-year chart to study. A bed-filling visual in the site's existing physical-metaphor style, not a grid of four equal boxes.
 - **Ready-to-queue brief:** needs-spec — the four rotation groups aren't currently a field on `crops.ts` (only hardy/tender/half-hardy categories exist), so this needs a small new per-crop mapping before the UI can be built — flag this clearly as the one piece of new data work, smaller than it sounds but not zero; links → crop-rotation guide (stays the deep-dive); affiliate = the allotment planner notebook already linked from that guide; design = one named answer first, the reasoning as a quiet line beneath, no four-box grid (ANTI_PATTERNS §1).
 - **Added:** 2026-12-06 · **Run:** forager-2026-12-06
+
+---
+
+_Shortlist from the Forager's run of 13 December — ranked best-first. Checked
+against `docs/CUT_LIST.md`, the full 113-card reconciled board (recovered from
+`origin/dreams/2026-12-12`, not stale `main`) and `docs/dreams/wisdom.md` before
+pitching. Note for the bench: that reconciled board confirms a very large
+pile — most of cards 1–113 are still `proposed`/`approved` and unbuilt, stuck
+behind PR #3's 129-day stalled review. Not re-pitching any of it. Also flagging,
+briefly, since it matters more than any idea below: `docs/dreams/wisdom.md`
+(12 Dec) says the live site has been returning HTTP 503 since at least 7
+December — still down as of the last check. That's outside what this run can
+fix or even verify itself; it's in this week's email so it doesn't wait for
+the usual read._
+
+### 114. Windowsill Real Estate — does your January sowing plan actually fit?
+- **Type:** feature _(→ needs-spec on approval)_
+- **Status:** proposed
+- **Score:** High payoff / Low–medium effort · a fresh application of the site's proven calculator DNA, not a repeat of any propagator/frost-date feature already on the board
+- **Evidence:** the site's *own* seasonal buying copy already names the real January problem in `src/data/seasonal-kit.ts`: "January is the armchair month — seed catalogues, graph paper, and the first hopeful sowings on a warm windowsill." Every January seed-buying piece found this run (RHS "seeds: the inside story", Gardening Know How's "3 seed ordering mistakes", Bob Vila's seed-shopping-mistakes column, the long-running "Seedy Thoughts" garden-blog genre) converges on the same joke-that's-true: gardeners order far more than any windowsill can hold, every single January, and find out the hard way in February. Checked the reconciled board directly — card 111 ("First Light") answers *when* to start sowing by postcode; nothing anywhere on the board answers whether what's already been bought will physically fit anywhere. Genuinely new ground, not a duplicate.
+- **Pitch:** two honest questions — roughly how much windowsill/shelf space is actually free, and how many things are sown or about to be sown — and it gives one plain, kind answer: what fits now, what should wait a fortnight, what wants potting on sooner than the packet admits. A sill filling up with pots as the visual, the same physical-metaphor move as the Glut-o-meter's rising meter and the green-manure picker's filling bed — never a grid, never a chip list of crop names (ANTI_PATTERNS §1/§2). The comedy is gentle, not mocking: everyone overorders in January, the tool's job is to help, not to scold.
+- **Ready-to-queue brief:** needs-spec — reuses existing seed-starting data (no new crop data required, just rough space-per-pot/tray assumptions); links → seed-starting guide, best-heated-propagators-grow-lights-uk (already live, no new commercial ground needed — that buying guide already exists in `editorial-posts.ts`, so this tool should link to it rather than try to re-source kit); design = one answer first, a filling-windowsill visual, no metric tiles; voice = warm, self-aware, "we've all done it," never superior.
+- **Added:** 2026-12-13 · **Run:** forager-2026-12-13
+
+### 115. Seedy Sunday — where to swap seed this winter, and why it's worth the walk
+- **Type:** content
+- **Status:** proposed
+- **Score:** Medium–high payoff / Low effort
+- **Evidence:** Brighton & Hove's Seedy Sunday — the UK's best-known seed swap, now in its third decade — runs its 2027 event on **Sunday 7 February**, with smaller Seedy Saturday/Sunday swaps happening in towns across the UK through January and February on the same pattern. WTS has zero content on seed swaps anywhere (checked `src/app/guides` and `src/data/editorial-posts.ts` directly). This is a different story to the seed-*saving* piece Kate parked in card 3 — that was about growing your own seed from F1 stock the site sells; this is about a real, dated, UK-wide community event most readers have never been to, closer in spirit to the flower-seed-saving piece she approved (card 10) and National Allotments Week (card 9) than to anything F1-adjacent.
+- **Pitch:** a warm, practical "go to one of these" piece — what a seed swap actually is (bring what you don't need, take what you do, pay-what-you-can on the rest), what to bring in an old jar or envelope so you're not turning up empty-handed, and a nod to looking for a local one even if Brighton's too far. A gentle use for all those half-used packets from seasons past — thrift again, the site's recurring note, but about community this time rather than solo stewardship.
+- **Ready-to-queue brief:** target "seed swap near me uk" / "seedy sunday 2027"; angle = go to one, don't just read about one; links → companion-planting hub (flowers worth swapping), the flower-seed-saving piece (card 10) once it exists; voice = plain and inviting, no event-listicle energy, closer to a nudge from a friend who's already been; **verify the Brighton date and at least one or two other regional swaps are still confirmed closer to publish, dates for smaller local events move.**
+- **Added:** 2026-12-13 · **Run:** forager-2026-12-13
+
+### 116. The guttering trick — an early start for peas with no greenhouse at all
+- **Type:** content
+- **Status:** proposed
+- **Score:** Medium payoff / Low effort
+- **Evidence:** the classic UK allotment technique — sow peas close together along a length of old guttering indoors or in a cold frame in January/February, then slide the whole rooted row straight into an outdoor trench a few weeks later with barely a disturbed root — is named as a standard January/February job across RHS-adjacent sources but, checked directly, doesn't appear anywhere on WTS: `overwintering-broad-beans-and-peas` covers only the *autumn* sowing, and no guide mentions guttering at all. It's exactly the "trick nobody's telling you" shape that made card 7 (seeds not germinating in heat) land well — a specific, slightly surprising method rather than a generic grow-guide.
+- **Pitch:** a short, delighted piece on the trick itself — why a scrap of guttering beats a pot (the row slides out in one piece, roots barely know they've moved), which peas suit it, and the satisfaction of a head start costing nothing but an offcut from the shed. Ends by pointing at the existing overwintering-peas guide for the autumn-sown route, so a reader gets the full picture of "however you get ahead of spring."
+- **Ready-to-queue brief:** target "sowing peas in guttering" / "how to get an early pea crop uk"; angle = the trick, thrift-flavoured, not a general how-to-grow-peas page; links → overwintering-broad-beans-and-peas, succession-sowing; voice = plain delight at a clever free method, no soil-science lecture; no affiliate push needed — the whole point is using something you already have.
+- **Added:** 2026-12-13 · **Run:** forager-2026-12-13
+
+---
+
+_The Dreamer's run of 19 December — two scope-addition dreams, tagged
+`from-a-dream`, the board's single best-performing move. Checked against
+everything above, `CUT_LIST.md` and `ANTI_PATTERNS.md` before pitching;
+neither is new ground, both are fixes to something already found._
+
+### 117. Escalate a long-stalled approved PR the same way an outage gets escalated
+- **Type:** feature _(process note — a crew-notification rule, not site content)_
+- **Status:** proposed
+- **Source:** from-a-dream (The Dreamer, 2026-12-19)
+- **Score:** High payoff / Very low effort
+- **Evidence:** card 108 (approved in spirit by being acted on, not yet by Kate) established that a routine finding the live site down is worth an immediate notification, not a line in next week's digest. PR #3 — the Glut-o-meter, approved 11 July, built 5 August — has now waited **136 days** for a first human review, confirmed by direct GitHub API check (zero reviews, one comment, `mergeable: true`). It blocks cards 13, 14, 16–21 and everything queued behind it under the Night Gardener's one-open-PR rule. This is the same shape of finding as the outage — something that sat correctly reported, on a report this memory reads every week, while actually costing real time — just slower-moving, which is exactly why it's never crossed whatever threshold triggers an out-of-cycle flag.
+- **Pitch:** no new page, no new build. A plain rule: once an approved, built, mergeable PR has waited some threshold (suggest 30 days, generously past any normal review delay) with zero human engagement, that's worth a direct notification on its own, the same way a dead homepage is — not folded into the weekly digest where it's sat, visible and unactioned, for over four months.
+- **Ready-to-queue brief:** not content — a standing instruction for whichever routine checks PR state (or this memory, since it already checks weekly); no new target query, no new build; the threshold number is a suggestion, Kate's call.
+- **Added:** 2026-12-19 · **Run:** dream-2026-12-19
+
+### 118. Point `/kit`'s own promo widget at `/kit`, or decide to retire it
+- **Type:** feature _(scope addition — a one-line fix, or a retirement decision, not new content)_
+- **Status:** proposed
+- **Source:** from-a-dream (The Dreamer, 2026-12-19)
+- **Score:** High payoff / Very low effort
+- **Evidence:** the SEO Watchdog's 15 December report found, by direct grep across `src/app` and `src/components`, that nothing on the site links to `/kit` itself — the kit-recommendation widget that appears across the site (`src/components/SeasonalKitEdit.tsx:60`) links to `/sow#kit` instead. `/kit` exists, is indexable, and presumably carries its own affiliate gear picks, but gets zero internal link equity and zero click-through from the one component built to promote it. `docs/CUT_LIST.md` §8 already bans silent WIP of exactly this shape.
+- **Pitch:** either point `SeasonalKitEdit.tsx:60` at `/kit` instead of `/sow#kit`, or — if `/sow#kit` is genuinely the intended destination and `/kit` should be retired — make that call and act on it, rather than leave a monetised page sitting unreachable by accident.
+- **Ready-to-queue brief:** a one-line change to `SeasonalKitEdit.tsx`, or a short redirect/removal if `/kit` is retired instead; no new target query either way; Kate's call on which page is the real one.
+- **Added:** 2026-12-19 · **Run:** dream-2026-12-19
 
 ## Approved
 
