@@ -70,6 +70,9 @@ month) is a traffic-and-merchant problem, not a link-placement one.
 2. **Pick one real product for each row of the compost bins guide** (and the
    other buying guides). Prefer Thompson & Morgan where they stock it: 8%
    against Amazon's 3.4%, and a product page instead of a search.
+   **Done 1 Dec 2026:** 29 of 30 rows now link one product (15 T&M, 14 Amazon
+   /dp/ pages); the aluminium & glass greenhouse row stays a search. See
+   `docs/plans/buying-guide-picks-2026-12.md`.
 3. **Join a specialist merchant programme** for big-ticket items (polytunnels,
    raised beds, greenhouses). One sale outweighs a year of Amazon.
 4. **Decide on email** (`NEXT_PUBLIC_EMAIL_SIGNUPS`): 43 sign-ups so far with
