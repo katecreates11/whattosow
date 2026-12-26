@@ -2218,6 +2218,160 @@ neither is new ground, both are fixes to something already found._
 - **Ready-to-queue brief:** a one-line change to `SeasonalKitEdit.tsx`, or a short redirect/removal if `/kit` is retired instead; no new target query either way; Kate's call on which page is the real one.
 - **Added:** 2026-12-19 · **Run:** dream-2026-12-19
 
+---
+
+_**Recovered by The Dreamer, 26 December** — the 20 December Forager run
+committed to a branch (`ideas/weekly-2026-12-20`) instead of `main`, the
+same long-running pattern — but its own text confirms it checked pitches
+against the full 118-card reconciled board recovered from
+`origin/dreams/2026-12-19`, not stale `main`, before writing anything:
+zero duplicates, zero numbering collision. Recovered here, unedited._
+
+### 119. Get your plot ready for the Big Garden Birdwatch
+- **Type:** content
+- **Status:** proposed
+- **Score:** High payoff / Low effort
+- **Evidence:** the RSPB's Big Garden Birdwatch runs the weekend of 29–31
+  January 2027 (registration opened 9 December) — the UK's biggest garden
+  wildlife event, squarely inside the next 4–8 weeks. A direct check of the
+  board (118 cards) and the live site turns up nothing: the only
+  wildlife-adjacent content anywhere is the approved-but-unbuilt
+  bonfire-hedgehog note. WTS already holds the ingredients for a genuinely
+  useful tie-in — the companion-planting hub (the site's #1 page) already
+  lists sunflowers and marigolds as companion flowers, and both are exactly
+  the seed-head plants that bring finches and tits into a plot in January,
+  if left standing rather than tidied away for winter.
+- **Pitch:** a short, practical piece — not "spot these birds" (every
+  gardening site already runs that one) but "what's worth leaving messy
+  until the 31st": seed heads on spent sunflowers and marigolds, a patch of
+  ivy left to berry, a log pile left alone. Plain and specific — never "the
+  birds will thank you," just what actually brings them in and why tidying
+  it away now would waste a free show. Closes by pointing at the
+  companion-planting hub (this year's seed-head plants are this spring's
+  companions too) rather than a new, separate idea.
+- **Ready-to-queue brief:** target "get garden ready for big garden
+  birdwatch" / "what to leave for birds in winter uk"; angle = what *not*
+  to tidy, not a bird-ID list; links → companion-planting hub,
+  preparing-your-plot-for-winter; voice = plain observation, no
+  personifying the birds or the garden; no affiliate push — keep it
+  link-light, like the bonfire-hedgehog note.
+- **Added:** 2026-12-20 · **Run:** forager-2026-12-20
+
+### 120. "Which day's yours?" — a Birdwatch weekend weather-timing tool
+- **Type:** feature _(→ needs-spec on approval)_
+- **Status:** proposed
+- **Score:** Medium payoff / Low effort · extends the site's existing
+  weather plumbing, not a new engine
+- **Evidence:** the RSPB's own advice is to pick a calm hour when birds are
+  actually active and you can sit comfortably for the full hour — nobody
+  currently turns that into an answer for a specific reader's specific
+  weekend. WTS's weather engine (`weather-intelligence.ts`, already powering
+  the watering note and Blight Watch) resolves to daily conditions, not
+  hourly — checked directly — so the honest version of this tool compares
+  Saturday against Sunday for the reader's postcode, not hour against hour.
+  A smaller, truer claim than a dial would be, and it needs no new data
+  source.
+- **Pitch:** enter your postcode the week of the Birdwatch, and it says
+  plainly which of the two days looks calmer and drier where you are — one
+  sentence of judgement, not a forecast table, in the site's tactile style
+  (two simple weekend "panels," one visibly calmer than the other, not a
+  metric strip). If both days look equally blustery, it says so and
+  suggests a sheltered spot by a feeder instead.
+- **Ready-to-queue brief:** needs-spec — reuses `weather-intelligence.ts`'s
+  existing daily forecast and the postcode plumbing already live elsewhere;
+  no new infrastructure; only buildable the week of 29–31 Jan 2027, so
+  time-box it; links → card 119's piece once live; no metric tiles, no
+  hour-by-hour promise the data can't back up.
+- **Added:** 2026-12-20 · **Run:** forager-2026-12-20
+
+### 121. Snowdrops "in the green" — order and plant now for February
+- **Type:** monetisation
+- **Status:** proposed
+- **Score:** Medium–high payoff / Low effort
+- **Evidence:** snowdrops are sold and planted differently from every bulb
+  already on the board (daffodils, tulips, crocus, allium, hyacinth, all
+  pitched as dry autumn-planted bulbs) — "in the green," dug while still in
+  leaf and despatched for planting through February, with suppliers warning
+  they must go in within about 72 hours of arrival. February is the
+  RHS-/National Trust-confirmed planting window, and UK snowdrop
+  walks/open gardens are a genuine, well-loved February moment — real
+  search demand, zero overlap with the autumn-bulb cluster already on the
+  board (checked: "snowdrop" appears nowhere in the 118-card board or in
+  `crops.ts`).
+- **Pitch:** a short, gentle piece in the thrift-and-anticipation voice —
+  why "in the green" rather than a dry bulb, order now so they arrive in
+  February, plant the moment they turn up, and a nod to the UK's
+  open-garden snowdrop walks. A genuine new commercial category, so it
+  earns its own small page rather than a section bolted onto card 25/27's
+  work.
+- **Ready-to-queue brief:** target "snowdrops in the green" / "when to
+  plant snowdrops uk"; angle = order now, plant fast, no dry-bulb
+  confusion; links → companion-planting hub only if a natural tie-in
+  exists, otherwise stands alone; voice = plain and anticipatory, no
+  "magical" language; **check Awin/affiliate partners stock snowdrop
+  bulbs-in-the-green before building — new commercial ground, same caution
+  as cards 1 and 25.**
+- **Added:** 2026-12-20 · **Run:** forager-2026-12-20
+
+---
+
+_The Dreamer's run of 26 December — two scope-addition dreams, tagged
+`from-a-dream`. Both are process fixes on findings already sitting on a
+crew branch, not new content; checked against everything above,
+`CUT_LIST.md` and `ANTI_PATTERNS.md` before pitching._
+
+### 122. Reconsider the Night Gardener's one-open-PR rule — it's now the backlog's single bottleneck
+- **Type:** feature _(process note — a standing rule, not site content)_
+- **Status:** proposed
+- **Source:** from-a-dream (The Dreamer, 2026-12-26)
+- **Score:** High payoff / Very low effort
+- **Evidence:** PR #3 has waited 143 days for a first human review. Under
+  the Night Gardener's one-open-PR-at-a-time rule, that single unreviewed
+  PR has frozen every other approved, build-ready card behind it — cards
+  13, 14, 16–21 and, in principle, everything approved since. The rule was
+  presumably meant to keep review manageable; in practice, for over four
+  months, it has meant "one unreviewed PR equals zero shipped." Card 117
+  (proposed last week) argues the age of a stalled PR deserves escalation;
+  this is the companion question underneath it — whether the rule that
+  lets one PR block the whole queue still earns its keep given what it's
+  actually cost.
+- **Pitch:** no new build. A plain question for Kate: keep the one-PR rule
+  as-is (and treat a 30+ day stall as the cue to review or close it, per
+  card 117), or let the Night Gardener open a second PR for a different,
+  independent card once the first has gone a set number of days without
+  engagement — so one slow review doesn't freeze an entire backlog again.
+  Either answer is fine; the current silent default (one PR, indefinitely)
+  is the one option nobody actually chose.
+- **Ready-to-queue brief:** not content — a standing instruction for the
+  Night Gardener's own build rule; no new target query, no new build;
+  Kate's call entirely.
+- **Added:** 2026-12-26 · **Run:** dream-2026-12-26
+
+### 123. Six confirmed-dead Sarah Raven links — fix or drop, four months overdue on half of them
+- **Type:** monetisation _(a mechanical fix, not new content)_
+- **Status:** proposed
+- **Source:** from-a-dream (The Dreamer, 2026-12-26)
+- **Score:** High payoff / Very low effort
+- **Evidence:** the 21 December Groundskeeper report checked all six exact
+  product URLs by name and confirmed all six genuinely 404, not
+  bot-blocked: `radishes-french-breakfast`, `parsnips-tender-and-true`,
+  `spring-onions-ishikura` (found since November), plus
+  `squash-uchiki-kuri`, `basil-genovese` and `rhubarb-champagne` (flagged
+  dead back in August — four months unfixed). Every one of these varieties
+  still carries a working Thompson & Morgan and/or Suttons link alongside
+  the dead Sarah Raven one, so the page doesn't look broken to a visitor —
+  but every Sarah Raven click on these six earns nothing. This is real,
+  current, confirmed revenue loss sitting on a one-line-per-variety fix.
+- **Pitch:** no new page, no new research. For each of the six varieties in
+  `src/data/varieties.ts`, either find the product's current Sarah Raven
+  URL and swap it in, or drop that supplier row for that variety and let
+  the working T&M/Suttons link carry it alone. A fifteen-minute fix,
+  whichever way Kate wants it done.
+- **Ready-to-queue brief:** a mechanical edit to six lines in
+  `src/data/varieties.ts` (303, 740, 817, 1604, 2395, 2831); no new target
+  query; no voice work needed.
+- **Added:** 2026-12-26 · **Run:** dream-2026-12-26
+
 ## Approved
 
 _(empty)_
