@@ -2372,6 +2372,102 @@ crew branch, not new content; checked against everything above,
   query; no voice work needed.
 - **Added:** 2026-12-26 · **Run:** dream-2026-12-26
 
+---
+
+_Shortlist from the Forager's run of 27 December — ranked best-first.
+Branched this week from `origin/dreams/2026-12-26`, the newest branch
+with the reconciled board, rather than stale `main` — the git-base drift
+`docs/dreams/wisdom.md` §1/§5 has flagged three times. Checked every
+pitch below against all 123 cards above, `docs/CUT_LIST.md`,
+`docs/ANTI_PATTERNS.md` and `docs/dreams/wisdom.md` before writing
+anything; nothing here repeats a proposed, approved, parked, done or
+binned idea. Given how deep the backlog already runs (123 cards, no
+Potting Bench decision in 138 days per wisdom.md), this run stopped at
+two tightly-evidenced pitches rather than stretching to five — the
+instruction is "never pad," and this window's obvious seasonal ground
+(seed potatoes, bulb forcing, windowsill sowing, the Birdwatch) is
+already claimed by cards 25, 27, 49, 84, 87, 88, 92–94, 98, 99, 110, 111,
+113–116, 119–121. One of the two below is a direct pickup of the open
+thread wisdom.md named for this week: "garden tool care... Forager-shaped,
+not re-pitched here as content; one for next week's run to pick up."_
+
+### 124. "Give your tools their winter service" — the proper tool-care guide the site has never written
+- **Type:** content
+- **Status:** proposed
+- **Score:** High payoff / Low effort
+- **Evidence:** picking up the open thread `docs/dreams/wisdom.md` §5
+  named this week almost word for word — the SEO Watchdog flagged garden
+  tool care as mentioned twice on-site with no proper guide. Confirmed
+  directly: card 83's wet-day piece (still unbuilt) gives it one line
+  ("cleaning and sharpening tools"), and the composting guide nods at
+  tool hygiene in passing — neither is the thing itself. Every current UK
+  source agrees December–January is the servicing window: [Homes &
+  Gardens' "7 Essential Garden Tools to Service in December"](https://www.homesandgardens.com/uk/gardens/essential-garden-tools-to-service-in-december),
+  Thompson & Morgan's and Hillier's own care guides, and the RHS's
+  cleaning-hand-tools page all give the same plain routine — clean, sharpen
+  with the original bevel kept, oil the metal and the hinges, store dry.
+  Nobody on WTS has told a reader how, despite two near-misses pointing at
+  exactly this gap.
+- **Pitch:** the one quiet job that makes every spring job easier and
+  kinder to the plant — sharpening spades and hoes with a file or oil
+  stone along the blade's own angle, cleaning sap off secateurs and
+  oiling the pivot so they don't seize, wiping wooden handles with linseed
+  oil before they crack, and where to put everything so the rust doesn't
+  creep back in before spring. Plain and practical, no ceremony — this is
+  a shed job, not a workshop one.
+- **Ready-to-queue brief:** target "how to clean and sharpen garden tools
+  uk" / "garden tool maintenance winter"; angle = the one quiet job, not a
+  listicle; links ← card 83 once it exists (cross-link rather than
+  duplicate its one line), → `preparing-your-plot-for-winter`; voice =
+  plain, practical, Pooh-warm without being twee; **honest monetisation
+  note: no sharpening stone, oil stone or secateur product exists in
+  `kit.ts`/`crop-kit.ts` yet — go affiliate-light on the first draft
+  rather than force an unsourced buy-point, same caution as card 23's
+  apple piece.**
+- **Added:** 2026-12-27 · **Run:** forager-2026-12-27
+
+### 125. "Fill the Bed" — a raised-bed soil & no-dig layer calculator
+- **Type:** feature _(→ needs-spec on approval)_
+- **Status:** proposed
+- **Score:** High payoff / Medium effort · extends the proven calculator
+  DNA onto ground the site owns commercially but has never built a tool
+  for
+- **Evidence:** checked `growing-veg-in-containers` and the whole guides
+  directory directly — nothing tells a reader how much soil or compost a
+  new raised bed actually needs, despite `best-raised-beds-uk` already
+  being a buying guide with its own homepage rotation slot
+  (`seasonal-kit.ts`'s "Building or adding a bed this spring" hook) and
+  buying guides converting at 23.7% against 2–6% elsewhere (per
+  `docs/dreams/wisdom.md`'s Phase 12 analytics) — this feeds that
+  already-converting guide a tool instead of a paragraph. Real demand for
+  exactly this sum already exists off-site: several UK raised-bed soil
+  calculators ([Calks.uk](https://calks-uk.pages.dev/calculator/raised-bed-calculator/),
+  [Omni Calculator](https://www.omnicalculator.com/biology/raised-bed-soil),
+  [UKcalculator.com](https://ukcalculator.com/soil-calculator.html), the
+  last updated February 2026) and no-dig is a dominant current UK method —
+  [Charles Dowding's own forum](https://forum.charlesdowding.co.uk/?p=42771)
+  has threads asking this exact question. Confirmed distinct from the
+  site's existing, unfinished `bed-planner` (CUT_LIST §1): that tool lays
+  out *what* to plant where; this is the much smaller, separate sum of
+  *how much to fill it with* before anything's planted — no overlap, and
+  no dependency on the stalled tool's fate.
+- **Pitch:** enter a bed's length, width and height (or pick a common
+  size), and it works out how much soil/compost to order, in bags or
+  bulk, with a bed-filling visual as the answer — the same physical-
+  metaphor move Kate has approved twice before (the Glut-o-meter's
+  weighing, card 14's bed-filling green manure). One honest line on
+  no-dig layering (cardboard down, compost on top, no need to dig the
+  ground first) for anyone who asks. Ends by pointing at
+  `best-raised-beds-uk` for the bed itself.
+- **Ready-to-queue brief:** needs-spec — a simple volume formula (L×W×H
+  plus 10–20% for settlement, matching the method the UK calculators
+  above already use), one filling-bed visual, no metric-tile row; links →
+  `best-raised-beds-uk`, `growing-veg-in-containers`; **honest
+  monetisation note: no soil/compost bulk-bag product exists in `kit.ts`
+  yet — check Awin stock before building, this may be a new commercial
+  category rather than an extension of the existing raised-bed link.**
+- **Added:** 2026-12-27 · **Run:** forager-2026-12-27
+
 ## Approved
 
 _(empty)_
